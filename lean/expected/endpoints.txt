@@ -1,0 +1,329 @@
+def X09.gridPoints.{u} : {ι : Type u} → Set (ι → ℤ) → Set (ι → ℝ) :=
+fun {ι} X => Set.range fun z i => ↑(↑z i)
+def X09.gridFace.{u, v} : {ι : Type u} →
+  {δ : Type v} → [Fintype ι] → (X : Set (ι → ℤ)) → [Fintype ↑X] → ((ι → ℤ) → ℝ) → (ι → δ → ℤ) → (δ → ℝ) → Set (ι → ℝ) :=
+fun {ι} {δ} [Fintype ι] X [Fintype ↑X] c w b =>
+  {x | x ∈ X09.gridSlice X w b ∧ ∀ y ∈ X09.gridSlice X w b, X09.gridEnvelope X c x ≤ X09.gridEnvelope X c y}
+def X09.D.{v} : {δ : Type v} → [Fintype δ] → (δ → ℝ) → (δ → ℤ) → ℕ → ℕ :=
+fun {δ} [Fintype δ] b s Δ => ⌈‖b - fun a => ↑(s a)‖ / (2 * ↑Δ)⌉₊
+def X09.T : ℕ → ℕ → ℕ :=
+fun m Δ => (2 * Δ + 1) ^ m
+def X09.L : ℕ → ℕ → ℕ :=
+fun m Δ => (4 * m * Δ + 1) ^ m
+def X09.P : ℕ → ℕ → ℕ :=
+fun m Δ => 2 * m + 2 * X09.L m Δ * (X09.T m Δ ^ 2 + m)
+def X09.feasible.{u, v} : {α : Type u} →
+  [Fintype α] → [DecidableEq α] → {δ : Type v} → Matroid α → (α → δ → ℤ) → (δ → ℝ) → Set (α → ℝ) :=
+fun {α} [Fintype α] [DecidableEq α] {δ} M w b =>
+  {x |
+    x ∈ (convexHull ℝ) {z | ∃ B, M.IsBase ↑B ∧ (fun e => if e ∈ B then 1 else 0) = z} ∧
+      ∀ (a : δ), ∑ e, x e * ↑(w e a) = b a}
+def X09.face.{u, v} : {α : Type u} →
+  [Fintype α] → [DecidableEq α] → {δ : Type v} → Matroid α → (α → δ → ℤ) → (α → ℝ) → (δ → ℝ) → Set (α → ℝ) :=
+fun {α} [Fintype α] [DecidableEq α] {δ} M w c b =>
+  {x | x ∈ X09.feasible M w b ∧ ∀ y ∈ X09.feasible M w b, ∑ e, x e * c e ≤ ∑ e, y e * c e}
+X09.slice_iff.{u, v} {α : Type u} [Fintype α] [DecidableEq α] {δ : Type v} (M : Matroid α) (w : α → δ → ℤ) (b : δ → ℝ)
+  (x : α → ℝ) : x ∈ X09.feasible M w b ↔ EF.LP.Slice M w b x
+X09.targets.{u, v} {α : Type u} [Fintype α] [DecidableEq α] {δ : Type v} [Fintype δ] (M : Matroid α) (w : α → δ → ℤ)
+  (c : α → ℝ) (b : δ → ℝ) (s : δ → ℤ) (Δ : ℕ) (hΔ : 0 < Δ) (bd : ∀ (e : α) (a : δ), |w e a| ≤ ↑Δ)
+  (reach : ∃ C, M.IsBase ↑C ∧ ∀ (a : δ), ∑ e ∈ C, w e a = s a) (x : α → ℝ) (hx : EF.LP.Slice M w b x)
+  (opt : ∀ (y : α → ℝ), EF.LP.Slice M w b y → ∑ e, x e * c e ≤ ∑ e, y e * c e)
+  (ext :
+    ∀ (y z : α → ℝ),
+      EF.LP.Slice M w b y → EF.LP.Slice M w b z → (∀ (e : α), y e + z e = 2 * x e) → ∀ (e : α), y e = x e) :
+  ∃ B,
+    M.IsBase ↑B ∧
+      (∀ (a : δ), ∑ e ∈ B, w e a = s a) ∧
+        (∀ (C : Finset α), M.IsBase ↑C → (∀ (a : δ), ∑ e ∈ C, w e a = s a) → ∑ e ∈ B, c e ≤ ∑ e ∈ C, c e) ∧
+          ∑ e, |x e - EF.LP.inc B e| ≤ ↑(X09.P (Fintype.card δ) Δ + 2 * X09.L (Fintype.card δ) Δ * X09.D b s Δ)
+X09.optimal_face.{u, v} {α : Type u} [Fintype α] [DecidableEq α] {δ : Type v} [Fintype δ] (M : Matroid α)
+  (w : α → δ → ℤ) (c : α → ℝ) (b : δ → ℝ) (s : δ → ℤ) (Δ : ℕ) (hΔ : 0 < Δ) (bd : ∀ (e : α) (a : δ), |w e a| ≤ ↑Δ)
+  (reach : ∃ C, M.IsBase ↑C ∧ ∀ (a : δ), ∑ e ∈ C, w e a = s a) (x : α → ℝ)
+  (hx : x ∈ Set.extremePoints ℝ (X09.face M w c b)) :
+  ∃ B,
+    M.IsBase ↑B ∧
+      (∀ (a : δ), ∑ e ∈ B, w e a = s a) ∧
+        (∀ (C : Finset α), M.IsBase ↑C → (∀ (a : δ), ∑ e ∈ C, w e a = s a) → ∑ e ∈ B, c e ≤ ∑ e ∈ C, c e) ∧
+          ∑ e, |x e - if e ∈ B then 1 else 0| ≤ ↑(X09.P (Fintype.card δ) Δ + 2 * X09.L (Fintype.card δ) Δ * X09.D b s Δ)
+X09.optimal_vertex.{u, v} {α : Type u} [Fintype α] [DecidableEq α] {δ : Type v} [Fintype δ] (M : Matroid α)
+  (w : α → δ → ℤ) (c : α → ℝ) (b : δ → ℝ) (s : δ → ℤ) (Δ : ℕ) (hΔ : 0 < Δ) (bd : ∀ (e : α) (a : δ), |w e a| ≤ ↑Δ)
+  (reach : ∃ C, M.IsBase ↑C ∧ ∀ (a : δ), ∑ e ∈ C, w e a = s a) (x : α → ℝ)
+  (hx : x ∈ Set.extremePoints ℝ (X09.feasible M w b))
+  (opt : ∀ y ∈ X09.feasible M w b, ∑ e, x e * c e ≤ ∑ e, y e * c e) :
+  ∃ B,
+    M.IsBase ↑B ∧
+      (∀ (a : δ), ∑ e ∈ B, w e a = s a) ∧
+        (∀ (C : Finset α), M.IsBase ↑C → (∀ (a : δ), ∑ e ∈ C, w e a = s a) → ∑ e ∈ B, c e ≤ ∑ e ∈ C, c e) ∧
+          ∑ e, |x e - if e ∈ B then 1 else 0| ≤ ↑(X09.P (Fintype.card δ) Δ + 2 * X09.L (Fintype.card δ) Δ * X09.D b s Δ)
+'X09.slice_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.optimal_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.optimal_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+def X09.optimalMarginals.{u, v} : {α : Type u} →
+  [DecidableEq α] → {δ : Type v} → Finset (Finset α) → (Finset α → ℝ) → (α → δ → ℤ) → (δ → ℝ) → Set (α → ℝ) :=
+fun {α} [DecidableEq α] {δ} F cost w b =>
+  {x | ∃ p, EF.LP.Optimal (EF.LP.col F w) (EF.LP.obj F cost) b p ∧ EF.LP.marginal p = x}
+X09.marginal_vertex.{u, v} {α : Type u} [DecidableEq α] {δ : Type v} {F : Finset (Finset α)} {cost : Finset α → ℝ}
+  {w : α → δ → ℤ} {b : δ → ℝ} {x : α → ℝ} (hx : x ∈ Set.extremePoints ℝ (X09.optimalMarginals F cost w b)) :
+  ∃ p, EF.LP.Vertex cost w b p ∧ EF.LP.marginal p = x
+X09.valuated_vertex.{u, v} {α : Type u} [DecidableEq α] {δ : Type v} [Fintype α] [Fintype δ] {F : Finset (Finset α)}
+  {cost : Finset α → ℝ} (val : EF.Valued F cost) (w : α → δ → ℤ) (b : δ → ℝ) (s : δ → ℤ) (Δ : ℕ) (hΔ : 0 < Δ)
+  (bd : ∀ (e : α) (a : δ), |w e a| ≤ ↑Δ) (reach : ∃ C ∈ F, ∀ (a : δ), ∑ e ∈ C, w e a = s a) (x : α → ℝ)
+  (hx : x ∈ Set.extremePoints ℝ (X09.optimalMarginals F cost w b)) :
+  ∃ B ∈ F,
+    (∀ (a : δ), ∑ e ∈ B, w e a = s a) ∧
+      (∀ C ∈ F, (∀ (a : δ), ∑ e ∈ C, w e a = s a) → cost B ≤ cost C) ∧
+        ∑ e, |x e - if e ∈ B then 1 else 0| ≤ ↑(X09.P (Fintype.card δ) Δ + 2 * X09.L (Fintype.card δ) Δ * X09.D b s Δ)
+X09.valuated_sensitivity.{u, v} {α : Type u} [DecidableEq α] {δ : Type v} [Fintype α] [Fintype δ]
+  {F : Finset (Finset α)} {cost : Finset α → ℝ} (val : EF.Valued F cost) (w : α → δ → ℤ) (s t : δ → ℤ) (Δ : ℕ)
+  (hΔ : 0 < Δ) (bd : ∀ (e : α) (a : δ), |w e a| ≤ ↑Δ) (reach : ∃ C ∈ F, ∀ (a : δ), ∑ e ∈ C, w e a = t a) (A : Finset α)
+  (ha : A ∈ F) (eq : ∀ (a : δ), ∑ e ∈ A, w e a = s a)
+  (best : ∀ C ∈ F, (∀ (a : δ), ∑ e ∈ C, w e a = s a) → cost A ≤ cost C) :
+  ∃ B ∈ F,
+    (∀ (a : δ), ∑ e ∈ B, w e a = t a) ∧
+      (∀ C ∈ F, (∀ (a : δ), ∑ e ∈ C, w e a = t a) → cost B ≤ cost C) ∧
+        ∑ e, |(if e ∈ A then 1 else 0) - if e ∈ B then 1 else 0| ≤
+          ↑(2 * X09.P (Fintype.card δ) Δ + 2 * X09.L (Fintype.card δ) Δ * X09.D (fun i => ↑(s i)) t Δ)
+'X09.marginal_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.valuated_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.valuated_sensitivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+X09.exact_optimization.{u, v} {α : Type u} [Fintype α] [DecidableEq α] {δ : Type v} [Fintype δ] (M : Matroid α)
+  (w : α → δ → ℤ) (c : α → ℝ) (s : δ → ℤ) (Δ : ℕ) (bd : ∀ (e : α) (a : δ), |w e a| ≤ ↑Δ)
+  (reach : ∃ C, M.IsBase ↑C ∧ ∀ (a : δ), ∑ e ∈ C, w e a = s a) (x : α → ℝ)
+  (hx : x ∈ Set.extremePoints ℝ (X09.feasible M w fun a => ↑(s a)))
+  (opt : ∀ y ∈ X09.feasible M w fun a => ↑(s a), ∑ e, x e * c e ≤ ∑ e, y e * c e) :
+  ∃ B,
+    M.IsBase ↑B ∧
+      (∀ (a : δ), ∑ e ∈ B, w e a = s a) ∧
+        (∀ (C : Finset α), M.IsBase ↑C → (∀ (a : δ), ∑ e ∈ C, w e a = s a) → ∑ e ∈ B, c e ≤ ∑ e ∈ C, c e) ∧
+          ∑ e, |x e - if e ∈ B then 1 else 0| ≤ ↑(X09.P (Fintype.card δ) Δ)
+'X09.exact_optimization' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EF.bases.{u} : {α : Type u} → [Finite α] → Matroid α → Finset (Finset α) :=
+fun {α} [Finite α] M => {C | M.IsBase ↑C}
+def EF.Valued.{u, v} : {α : Type u} →
+  [DecidableEq α] → {Γ : Type v} → [AddCommGroup Γ] → [LinearOrder Γ] → Finset (Finset α) → (Finset α → Γ) → Prop :=
+fun {α} [DecidableEq α] {Γ} [AddCommGroup Γ] [LinearOrder Γ] 𝓑 cost =>
+  ∀ C ∈ 𝓑,
+    ∀ D ∈ 𝓑,
+      ∀ x ∈ C \ D,
+        ∃ y ∈ D \ C,
+          insert y (C.erase x) ∈ 𝓑 ∧
+            insert x (D.erase y) ∈ 𝓑 ∧ cost (insert y (C.erase x)) + cost (insert x (D.erase y)) ≤ cost C + cost D
+def EF.Measure.avg.{u} : {τ : Type u} → [Fintype τ] → (τ → ℝ) → (τ → ℝ) → ℝ :=
+fun {τ} [Fintype τ] x f => ∑ t, x t * f t
+def EF.LP.Prob.{w} : {τ : Type w} → [Fintype τ] → (τ → ℝ) → Prop :=
+fun {τ} [Fintype τ] p => (∀ (i : τ), 0 ≤ p i) ∧ ∑ i, p i = 1
+def EF.LP.inc.{u} : {α : Type u} → [DecidableEq α] → Finset α → α → ℝ :=
+fun {α} [DecidableEq α] B e => if e ∈ B then 1 else 0
+def EF.LP.marginal.{u} : {α : Type u} → [DecidableEq α] → {𝓑 : Finset (Finset α)} → (↥𝓑 → ℝ) → α → ℝ :=
+fun {α} [DecidableEq α] {𝓑} p e => EF.Measure.avg p fun C => EF.LP.inc (↑C) e
+def EF.LP.wt.{u, v} : {α : Type u} → {δ : Type v} → (α → δ → ℤ) → Finset α → δ → ℝ :=
+fun {α} {δ} w C a => ∑ e ∈ C, ↑(w e a)
+def EF.LP.Feas.{v, w} : {δ : Type v} → {τ : Type w} → [Fintype τ] → (τ → δ → ℝ) → (δ → ℝ) → (τ → ℝ) → Prop :=
+fun {δ} {τ} [Fintype τ] v b p => EF.LP.Prob p ∧ ∀ (a : δ), (EF.Measure.avg p fun i => v i a) = b a
+def EF.LP.Optimal.{v, w} : {δ : Type v} →
+  {τ : Type w} → [Fintype τ] → (τ → δ → ℝ) → (τ → ℝ) → (δ → ℝ) → (τ → ℝ) → Prop :=
+fun {δ} {τ} [Fintype τ] v c b p =>
+  EF.LP.Feas v b p ∧ ∀ (q : τ → ℝ), EF.LP.Feas v b q → EF.Measure.avg p c ≤ EF.Measure.avg q c
+def EF.LP.col.{u, v} : {α : Type u} → {δ : Type v} → (𝓑 : Finset (Finset α)) → (α → δ → ℤ) → ↥𝓑 → δ → ℝ :=
+fun {α} {δ} 𝓑 w C => EF.LP.wt w ↑C
+def EF.LP.obj.{u} : {α : Type u} → (𝓑 : Finset (Finset α)) → (Finset α → ℝ) → ↥𝓑 → ℝ :=
+fun {α} 𝓑 c C => c ↑C
+def EF.LP.Vertex.{u, v} : {α : Type u} →
+  [DecidableEq α] → {δ : Type v} → {𝓑 : Finset (Finset α)} → (Finset α → ℝ) → (α → δ → ℤ) → (δ → ℝ) → (↥𝓑 → ℝ) → Prop :=
+fun {α} [DecidableEq α] {δ} {𝓑} c w b p =>
+  EF.LP.Optimal (EF.LP.col 𝓑 w) (EF.LP.obj 𝓑 c) b p ∧
+    ∀ (q r : ↥𝓑 → ℝ),
+      EF.LP.Optimal (EF.LP.col 𝓑 w) (EF.LP.obj 𝓑 c) b q →
+        EF.LP.Optimal (EF.LP.col 𝓑 w) (EF.LP.obj 𝓑 c) b r →
+          (∀ (e : α), EF.LP.marginal q e + EF.LP.marginal r e = 2 * EF.LP.marginal p e) →
+            ∀ (e : α), EF.LP.marginal q e = EF.LP.marginal p e
+def EF.LP.Slice.{u, v} : {α : Type u} →
+  [Fintype α] → [DecidableEq α] → {δ : Type v} → Matroid α → (α → δ → ℤ) → (δ → ℝ) → (α → ℝ) → Prop :=
+fun {α} [Fintype α] [DecidableEq α] {δ} M w b x =>
+  (∃ q, EF.LP.Prob q ∧ EF.LP.marginal q = x) ∧ ∀ (a : δ), ∑ e, x e * ↑(w e a) = b a
+def EF.LP.radius : ℕ → ℕ → ℕ → ℕ :=
+fun m Δ d => 2 * m + 2 * ((4 * m * Δ + 1) ^ m * (((2 * Δ + 1) ^ m) ^ 2 + (m + d)))
+EF.LP.exact_optimization.{u, v} {α : Type u} [Fintype α] [DecidableEq α] {δ : Type v} [Fintype δ] (M : Matroid α)
+  (w : α → δ → ℤ) (c : α → ℝ) (s : δ → ℤ) (Δ : ℕ) (bd : ∀ (e : α) (a : δ), |w e a| ≤ ↑Δ)
+  (reach : ∃ C, M.IsBase ↑C ∧ ∀ (a : δ), ∑ e ∈ C, w e a = s a) (x : α → ℝ) (hx : EF.LP.Slice M w (fun a => ↑(s a)) x)
+  (opt : ∀ (y : α → ℝ), EF.LP.Slice M w (fun a => ↑(s a)) y → ∑ e, x e * c e ≤ ∑ e, y e * c e)
+  (ext :
+    ∀ (y z : α → ℝ),
+      EF.LP.Slice M w (fun a => ↑(s a)) y →
+        EF.LP.Slice M w (fun a => ↑(s a)) z → (∀ (e : α), y e + z e = 2 * x e) → ∀ (e : α), y e = x e) :
+  ∃ B,
+    M.IsBase ↑B ∧
+      (∀ (a : δ), ∑ e ∈ B, w e a = s a) ∧
+        (∀ (C : Finset α), M.IsBase ↑C → (∀ (a : δ), ∑ e ∈ C, w e a = s a) → ∑ e ∈ B, c e ≤ ∑ e ∈ C, c e) ∧
+          ∑ e, |x e - EF.LP.inc B e| ≤ ↑(EF.LP.radius (Fintype.card δ) Δ 0)
+'EF.LP.exact_optimization' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FC7.Best.{u, v} : {α : Type u} →
+  {δ : Type v} → Finset (Finset α) → (Finset α → ℝ) → (α → δ → ℤ) → (δ → ℝ) → Finset α → Prop :=
+fun {α} {δ} F c w b A => A ∈ F ∧ EF.LP.wt w A = b ∧ ∀ C ∈ F, EF.LP.wt w C = b → c A ≤ c C
+def FC7.optimalHull.{u, v} : {α : Type u} →
+  {δ : Type v} → [DecidableEq α] → Finset (Finset α) → (Finset α → ℝ) → (α → δ → ℤ) → (δ → ℝ) → Set (α → ℝ) :=
+fun {α} {δ} [DecidableEq α] F c w b => (convexHull ℝ) {x | ∃ A, FC7.Best F c w b A ∧ EF.LP.inc A = x}
+FC7.endpoint.{u} {α : Type u} (x y : α → ℝ) : x ∈ Set.extremePoints ℝ (segment ℝ x y)
+FC7.support_in_face.{u, v} {α : Type u} {ι : Type v} [Fintype ι] {S : Set (α → ℝ)} {z : ι → α → ℝ} {G : Set (α → ℝ)}
+  (h : IsExtreme ℝ ((convexHull ℝ) S) G) (hz : ∀ (i : ι), z i ∈ S) {r : ι → ℝ} (nn : ∀ (i : ι), 0 ≤ r i)
+  (hm : Finset.univ.centerMass r z ∈ G) {i : ι} (hi : 0 < r i) : z i ∈ G
+FC7.expose.{u, v} {α : Type u} {ι : Type v} [Fintype α] [Fintype ι] {S : Set (α → ℝ)} {x y : α → ℝ} (z : ι → α → ℝ)
+  (hz : ∀ (i : ι), z i ∈ S) (hx : ∃ i, z i = x) (hy : ∃ i, z i = y)
+  (h : IsExtreme ℝ ((convexHull ℝ) S) (segment ℝ x y)) :
+  ∃ t, ∑ e, t e * x e = ∑ e, t e * y e ∧ ∀ (i : ι), z i ∉ segment ℝ x y → ∑ e, t e * x e < ∑ e, t e * z i e
+FC7.binary_segment.{u} {α : Type u} [DecidableEq α] {A B C : Finset α}
+  (h : EF.LP.inc C ∈ segment ℝ (EF.LP.inc A) (EF.LP.inc B)) : C = A ∨ C = B
+FC7.perturb.{u} {α : Type u} [DecidableEq α] {A : Finset α} {F : Finset (Finset α)} {c : Finset α → ℝ}
+  (v : EF.Valued F c) (ha : A ∈ F) (t : α → ℝ) :
+  ∃ ε,
+    0 < ε ∧
+      (EF.Valued F fun U => c U + ε * ∑ e ∈ U, t e) ∧
+        ∀ C ∈ F, c A < c C → c A + ε * ∑ e ∈ A, t e < c C + ε * ∑ e ∈ C, t e
+FC7.select_pair.{u, v} {α : Type u} {δ : Type v} [DecidableEq α] [Fintype α] {F : Finset (Finset α)} {c : Finset α → ℝ}
+  {w : α → δ → ℤ} {b : δ → ℝ} {A B : Finset α} (v : EF.Valued F c) (ha : FC7.Best F c w b A) (hb : FC7.Best F c w b B)
+  (h : IsExtreme ℝ (FC7.optimalHull F c w b) (segment ℝ (EF.LP.inc A) (EF.LP.inc B))) :
+  ∃ f, EF.Valued F f ∧ f A = f B ∧ ∀ C ∈ F, EF.LP.wt w C = b → C ≠ A → C ≠ B → f A < f C
+FC7.ends_mem.{u, v} {α : Type u} {δ : Type v} [DecidableEq α] {F : Finset (Finset α)} {c : Finset α → ℝ} {w : α → δ → ℤ}
+  {b : δ → ℝ} {x y : α → ℝ} (h : IsExtreme ℝ (FC7.optimalHull F c w b) (segment ℝ x y)) :
+  (∃ A, FC7.Best F c w b A ∧ EF.LP.inc A = x) ∧ ∃ B, FC7.Best F c w b B ∧ EF.LP.inc B = y
+FC7.edge_length.{u, v} {α : Type u} {δ : Type v} [DecidableEq α] [Fintype α] {F : Finset (Finset α)} {c : Finset α → ℝ}
+  [Fintype δ] (v : EF.Valued F c) (w : α → δ → ℤ) (b : δ → ℝ) (pos : 1 ≤ Fintype.card δ) (Δ : ℕ)
+  (bd : ∀ (e : α) (a : δ), |w e a| ≤ ↑Δ) (x y : α → ℝ) (h : IsExtreme ℝ (FC7.optimalHull F c w b) (segment ℝ x y)) :
+  ∑ e, |x e - y e| ≤ 2 * ↑(X09.P (Fintype.card δ) Δ)
+FC7.edge_hamming.{u, v} {α : Type u} [Fintype α] [DecidableEq α] {δ : Type v} [Fintype δ] {F : Finset (Finset α)}
+  {c : Finset α → ℝ} (v : EF.Valued F c) (w : α → δ → ℤ) (b : δ → ℝ) (pos : 1 ≤ Fintype.card δ) (Δ : ℕ)
+  (bd : ∀ (e : α) (a : δ), |w e a| ≤ ↑Δ) (x y : α → ℝ) (h : IsExtreme ℝ (FC7.optimalHull F c w b) (segment ℝ x y)) :
+  {e | x e ≠ y e}.card ≤ 2 * X09.P (Fintype.card δ) Δ
+FC7.exposed_edge_hamming.{u, v} {α : Type u} [Fintype α] [DecidableEq α] {δ : Type v} [Fintype δ]
+  {F : Finset (Finset α)} {c : Finset α → ℝ} (v : EF.Valued F c) (w : α → δ → ℤ) (b : δ → ℝ) (pos : 1 ≤ Fintype.card δ)
+  (Δ : ℕ) (bd : ∀ (e : α) (a : δ), |w e a| ≤ ↑Δ) (x y : α → ℝ)
+  (h : ∃ l, segment ℝ x y = {z | z ∈ FC7.optimalHull F c w b ∧ ∀ u ∈ FC7.optimalHull F c w b, l u ≤ l z}) :
+  {e | x e ≠ y e}.card ≤ 2 * X09.P (Fintype.card δ) Δ
+FC7.integer_hull_hamming.{u, v} {α : Type u} [Fintype α] [DecidableEq α] {δ : Type v} [Fintype δ] (M : Matroid α)
+  (w : α → δ → ℤ) (b : δ → ℝ) (pos : 1 ≤ Fintype.card δ) (Δ : ℕ) (bd : ∀ (e : α) (a : δ), |w e a| ≤ ↑Δ) (x y : α → ℝ)
+  (h :
+    IsExtreme ℝ
+      ((convexHull ℝ)
+        {z | ∃ A, M.IsBase ↑A ∧ (∀ (a : δ), ∑ e ∈ A, ↑(w e a) = b a) ∧ (fun e => if e ∈ A then 1 else 0) = z})
+      (segment ℝ x y)) :
+  {e | x e ≠ y e}.card ≤ 2 * X09.P (Fintype.card δ) Δ
+'FC7.expose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FC7.select_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FC7.edge_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FC7.edge_hamming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FC7.exposed_edge_hamming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FC7.integer_hull_hamming' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EF.Grid.MConvex.{u} : {ι : Type u} → [DecidableEq ι] → Set (ι → ℤ) → ((ι → ℤ) → ℝ) → Prop :=
+fun {ι} [DecidableEq ι] X c =>
+  ∀ x ∈ X,
+    ∀ y ∈ X,
+      ∀ (i : ι),
+        y i < x i →
+          ∃ j,
+            x j < y j ∧
+              EF.Grid.move x i j ∈ X ∧
+                EF.Grid.move y j i ∈ X ∧ c (EF.Grid.move x i j) + c (EF.Grid.move y j i) ≤ c x + c y
+def EF.Grid.move.{u} : {ι : Type u} → [DecidableEq ι] → (ι → ℤ) → ι → ι → ι → ℤ :=
+fun {ι} [DecidableEq ι] x i j k => (x k - if k = i then 1 else 0) + if k = j then 1 else 0
+def EF.Grid.weight.{u, z} : {ι : Type u} → [Fintype ι] → {δ : Type z} → (ι → δ → ℤ) → (ι → ℤ) → δ → ℤ :=
+fun {ι} [Fintype ι] {δ} w x a => ∑ i, x i * w i a
+def X09.gridCosts.{u} : {ι : Type u} → (X : Set (ι → ℤ)) → [Fintype ↑X] → ((ι → ℤ) → ℝ) → (ι → ℝ) → Set ℝ :=
+fun {ι} X [Fintype ↑X] c x => {a | ∃ p, EF.LP.Feas (fun z i => ↑(↑z i)) x p ∧ (EF.Measure.avg p fun z => c ↑z) = a}
+def X09.gridEnvelope.{u} : {ι : Type u} → (X : Set (ι → ℤ)) → [Fintype ↑X] → ((ι → ℤ) → ℝ) → (ι → ℝ) → ℝ :=
+fun {ι} X [Fintype ↑X] c x => sInf (X09.gridCosts X c x)
+def X09.gridSlice.{u, v} : {ι : Type u} →
+  {δ : Type v} → [Fintype ι] → Set (ι → ℤ) → (ι → δ → ℤ) → (δ → ℝ) → Set (ι → ℝ) :=
+fun {ι} {δ} [Fintype ι] X w b => {x | x ∈ (convexHull ℝ) (X09.gridPoints X) ∧ ∀ (k : δ), ∑ i, x i * ↑(w i k) = b k}
+X09.grid_labels.{u, v} {ι : Type u} {δ : Type v} [Fintype ι] [Fintype δ] (w : ι → δ → ℤ) (Δ : ℕ)
+  (bd : ∀ (e : ι) (a : δ), |w e a| ≤ ↑Δ) : (Finset.image w Finset.univ).card ≤ X09.T (Fintype.card δ) Δ
+X09.grid_slack (m Δ d : ℕ) : EF.LP.effectiveRadius m (X09.T m Δ) (2 * Δ) d + m + 1 ≤ X09.P m Δ + 2 * X09.L m Δ * d
+X09.grid_radius_slack.{u, v} {ι : Type u} {δ : Type v} [Fintype ι] [Fintype δ] (X : Set (ι → ℤ)) (w : ι → δ → ℤ)
+  (Δ d : ℕ) (bd : ∀ (e : ι) (a : δ), |w e a| ≤ ↑Δ) :
+  EF.Grid.radius X w (2 * Δ) d + EF.Grid.rank X w + 1 ≤ X09.P (Fintype.card δ) Δ + 2 * X09.L (Fintype.card δ) Δ * d
+X09.grid_bound.{u, v} {ι : Type u} {δ : Type v} [Fintype ι] [Fintype δ] (X : Set (ι → ℤ)) (w : ι → δ → ℤ) (Δ : ℕ)
+  (bd : ∀ (e : ι) (a : δ), |w e a| ≤ ↑Δ) : EF.Grid.bound X w (2 * Δ) ≤ ↑(2 * X09.P (Fintype.card δ) Δ)
+X09.grid_hull_iff.{u} {ι : Type u} (X : Set (ι → ℤ)) [Fintype ↑X] (x : ι → ℝ) :
+  x ∈ (convexHull ℝ) (X09.gridPoints X) ↔ ∃ p, EF.LP.Feas (fun z i => ↑(↑z i)) x p
+X09.grid_envelope_min.{u} {ι : Type u} (X : Set (ι → ℤ)) [Fintype ↑X] (c : (ι → ℤ) → ℝ) {x : ι → ℝ}
+  (hx : x ∈ (convexHull ℝ) (X09.gridPoints X)) : IsLeast (X09.gridCosts X c x) (X09.gridEnvelope X c x)
+X09.grid_law_iff.{u, v} {ι : Type u} {δ : Type v} [Fintype ι] (X : Set (ι → ℤ)) [Fintype ↑X] (c : (ι → ℤ) → ℝ)
+  (w : ι → δ → ℤ) (b : δ → ℝ) (x : ι → ℝ) (a : ℝ) :
+  EF.Grid.Law X c w b x a ↔ x ∈ X09.gridSlice X w b ∧ a ∈ X09.gridCosts X c x
+X09.grid_face_iff.{u, v} {ι : Type u} [Fintype ι] {δ : Type v} {X : Set (ι → ℤ)} {c : (ι → ℤ) → ℝ} {w : ι → δ → ℤ}
+  {b : δ → ℝ} {x : ι → ℝ} [Fintype ↑X] :
+  x ∈ X09.gridFace X c w b ↔ ∃ a, EF.Grid.Law X c w b x a ∧ ∀ (y : ι → ℝ) (d : ℝ), EF.Grid.Law X c w b y d → a ≤ d
+X09.grid_vertex.{u, v} {ι : Type u} [Fintype ι] {δ : Type v} {X : Set (ι → ℤ)} {c : (ι → ℤ) → ℝ} {w : ι → δ → ℤ}
+  {b : δ → ℝ} {x : ι → ℝ} [Fintype ↑X] (hx : x ∈ Set.extremePoints ℝ (X09.gridFace X c w b)) : EF.Grid.Vertex X c w b x
+X09.grid_proximity.{u, v} {ι : Type u} [Fintype ι] {δ : Type v} {X : Set (ι → ℤ)} {c : (ι → ℤ) → ℝ} [DecidableEq ι]
+  [Fintype δ] [Fintype ↑X] (m : EF.Grid.MConvex X c) (w : ι → δ → ℤ) (b : δ → ℝ) (s : δ → ℤ) (Δ : ℕ) (hΔ : 0 < Δ)
+  (bd : ∀ (e : ι) (a : δ), |w e a| ≤ ↑Δ) (reach : ∃ y ∈ X, EF.Grid.weight w y = s) (x : ι → ℝ)
+  (hx : x ∈ Set.extremePoints ℝ (X09.gridFace X c w b)) :
+  ∃ z ∈ X,
+    EF.Grid.weight w z = s ∧
+      (∀ y ∈ X, EF.Grid.weight w y = s → c z ≤ c y) ∧
+        ∑ i, |x i - ↑(z i)| ≤ ↑(X09.P (Fintype.card δ) Δ + 2 * X09.L (Fintype.card δ) Δ * X09.D b s Δ)
+X09.grid_sensitivity.{u, v} {ι : Type u} [Fintype ι] {δ : Type v} {X : Set (ι → ℤ)} {c : (ι → ℤ) → ℝ} [DecidableEq ι]
+  [Fintype δ] (m : EF.Grid.MConvex X c) (w : ι → δ → ℤ) (s t : δ → ℤ) (Δ : ℕ) (hΔ : 0 < Δ)
+  (bd : ∀ (e : ι) (a : δ), |w e a| ≤ ↑Δ) (reach : ∃ y ∈ X, EF.Grid.weight w y = t) (x : ι → ℤ) (hx : x ∈ X)
+  (ex : EF.Grid.weight w x = s) (best : ∀ y ∈ X, EF.Grid.weight w y = s → c x ≤ c y) :
+  ∃ z ∈ X,
+    EF.Grid.weight w z = t ∧
+      (∀ y ∈ X, EF.Grid.weight w y = t → c z ≤ c y) ∧
+        ∑ i, |↑(x i) - ↑(z i)| ≤
+          ↑(2 * X09.P (Fintype.card δ) Δ + 2 * X09.L (Fintype.card δ) Δ * X09.D (fun i => ↑(s i)) t Δ)
+'X09.grid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.grid_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.grid_hull_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.grid_envelope_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.grid_law_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.grid_face_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.grid_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.grid_proximity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.grid_sensitivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+X09.grid_saturated.{u, v} {ι : Type u} [Fintype ι] {δ : Type v} {X : Set (ι → ℤ)} {c : (ι → ℤ) → ℝ} {w : ι → δ → ℤ}
+  {s : δ → ℤ} [DecidableEq ι] (m : EF.Grid.MConvex X c) {x : ι → ℤ} (h : X09.gridReal x ∈ X09.gridHull X c w s) :
+  x ∈ X09.gridOpt X c w s
+X09.grid_face_step.{u, v} {ι : Type u} [Fintype ι] [DecidableEq ι] {δ : Type v} {X : Set (ι → ℤ)} {c : (ι → ℤ) → ℝ}
+  {w : ι → δ → ℤ} {s : δ → ℤ} {x y : ι → ℤ} {E : Set (ι → ℝ)} [Fintype δ] (m : EF.Grid.MConvex X c) (fin : X.Finite)
+  (Δ : ℕ) (bd : ∀ (e : ι) (a : δ), |w e a| ≤ ↑Δ) (h : IsExtreme ℝ (X09.gridHull X c w s) E) (ce : Convex ℝ E)
+  (hx : x ∈ X09.gridOpt X c w s) (hy : y ∈ X09.gridOpt X c w s) (ax : X09.gridReal x ∈ E) (ay : X09.gridReal y ∈ E)
+  (ne : x ≠ y) :
+  ∃ z ∈ X09.gridOpt X c w s,
+    X09.gridReal z ∈ E ∧
+      x ≠ z ∧
+        (∀ (i : ι), min (x i) (y i) ≤ z i ∧ z i ≤ max (x i) (y i)) ∧ EF.Grid.dist x z ≤ ↑(2 * X09.P (Fintype.card δ) Δ)
+X09.grid_consecutive.{u, v} {ι : Type u} {δ : Type v} {a b : ι → ℝ} {x y : ι → ℤ} [Fintype ι] [DecidableEq ι]
+  [Fintype δ] {X : Set (ι → ℤ)} {c : (ι → ℤ) → ℝ} {w : ι → δ → ℤ} {s : δ → ℤ} (m : EF.Grid.MConvex X c) (fin : X.Finite)
+  (Δ : ℕ) (bd : ∀ (e : ι) (k : δ), |w e k| ≤ ↑Δ) (face : IsExtreme ℝ (X09.gridHull X c w s) (segment ℝ a b))
+  (ax : X09.gridReal x ∈ segment ℝ a b) (ay : X09.gridReal y ∈ segment ℝ a b) (ne : x ≠ y)
+  (gap : ∀ z ∈ X09.gridOpt X c w s, X09.gridReal z ∉ openSegment ℝ (X09.gridReal x) (X09.gridReal y)) :
+  ∑ i, |↑(x i) - ↑(y i)| ≤ ↑(2 * X09.P (Fintype.card δ) Δ)
+X09.grid_edge_endpoints.{u, v} {ι : Type u} {δ : Type v} {a b : ι → ℝ} [Fintype ι] {X : Set (ι → ℤ)} {c : (ι → ℤ) → ℝ}
+  {w : ι → δ → ℤ} {s : δ → ℤ} (face : IsExtreme ℝ (X09.gridHull X c w s) (segment ℝ a b)) (ne : a ≠ b) :
+  (∃ x ∈ X09.gridOpt X c w s, X09.gridReal x = a) ∧ ∃ y ∈ X09.gridOpt X c w s, X09.gridReal y = b
+X09.grid_gap_iff_primitive.{u, v} {ι : Type u} [Fintype ι] {δ : Type v} {X : Set (ι → ℤ)} {c : (ι → ℤ) → ℝ}
+  {w : ι → δ → ℤ} {s : δ → ℤ} {x y : ι → ℤ} [DecidableEq ι] (m : EF.Grid.MConvex X c) (hx : x ∈ X09.gridOpt X c w s)
+  (hy : y ∈ X09.gridOpt X c w s) (ne : x ≠ y) :
+  (∀ z ∈ X09.gridOpt X c w s, X09.gridReal z ∉ openSegment ℝ (X09.gridReal x) (X09.gridReal y)) ↔
+    Finset.univ.gcd (y - x) = 1
+X09.grid_primitive_exists.{u, v} {ι : Type u} {δ : Type v} {a b : ι → ℝ} [Fintype ι] {X : Set (ι → ℤ)} {c : (ι → ℤ) → ℝ}
+  {w : ι → δ → ℤ} {s : δ → ℤ} (face : IsExtreme ℝ (X09.gridHull X c w s) (segment ℝ a b)) (ne : a ≠ b) :
+  ∃ d k, Finset.univ.gcd d = 1 ∧ 0 < k ∧ b - a = ↑k • X09.gridReal d
+X09.grid_primitive_direction.{u, v} {ι : Type u} [Fintype ι] {δ : Type v} {X : Set (ι → ℤ)} {c : (ι → ℤ) → ℝ}
+  {w : ι → δ → ℤ} {s : δ → ℤ} {a b : ι → ℝ} {d : ι → ℤ} [DecidableEq ι] [Fintype δ] (m : EF.Grid.MConvex X c)
+  (fin : X.Finite) (Δ : ℕ) (bd : ∀ (e : ι) (j : δ), |w e j| ≤ ↑Δ)
+  (face : IsExtreme ℝ (X09.gridHull X c w s) (segment ℝ a b)) (ne : a ≠ b) (prim : Finset.univ.gcd d = 1)
+  (dir : ∃ r, b - a = r • X09.gridReal d) : ∑ i, |↑(d i)| ≤ ↑(2 * X09.P (Fintype.card δ) Δ)
+X09.grid_primitive.{u, v} {ι : Type u} [Fintype ι] {δ : Type v} {X : Set (ι → ℤ)} {c : (ι → ℤ) → ℝ} {w : ι → δ → ℤ}
+  {s : δ → ℤ} {a b : ι → ℝ} [DecidableEq ι] [Fintype δ] (m : EF.Grid.MConvex X c) (fin : X.Finite) (Δ : ℕ)
+  (bd : ∀ (e : ι) (j : δ), |w e j| ≤ ↑Δ) (face : IsExtreme ℝ (X09.gridHull X c w s) (segment ℝ a b)) (ne : a ≠ b) :
+  ∃ d k, Finset.univ.gcd d = 1 ∧ 0 < k ∧ b - a = ↑k • X09.gridReal d ∧ ∑ i, |↑(d i)| ≤ ↑(2 * X09.P (Fintype.card δ) Δ)
+'X09.grid_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.grid_face_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.grid_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.grid_edge_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.grid_gap_iff_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.grid_primitive_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.grid_primitive_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X09.grid_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,104 @@
+\section{Optimal marginals and sensitivity}
+For a valuation $a$, let $Q_b$ be the set of marginals of distributions
+minimizing expected cost subject to expected weight $b$. When nonempty,
+this is a polytope. If $a$ is linear, $Q_b$ is the optimal face
+of the usual linear relaxation.
+\begin{theorem}\label{thm:val}
+Fix $b\in\R^m$ and a weight $b'$ attained by a basis.
+For every vertex $x$ of $Q_b$, some optimal basis $B$ at weight $b'$ satisfies
+\[
+ \|x-\ind_B\|_1\le P+2LD(b,b').
+\]
+For every specified optimal basis $C$ at weight $b$, there is an
+optimal basis $B$ at weight $b'$ satisfying
+\[
+ \|\ind_C-\ind_B\|_1\le 2P+2LD(b,b').
+\]
+\end{theorem}
+\begin{proof}
+If no distribution has expected weight $b$, both assertions are
+vacuous. Otherwise apply strong duality to the finite LP on distributions. Choose
+$t\in\R^m$ so that the minimizers of
+$a_t(U)=a(U)+t^\top W(U)$ include the support of every optimal
+distribution at $b$. Conversely a distribution on these minimizers
+with expected weight $b$ is optimal. Thus $Q_b$ is the intersection
+of the basis polytope of the minimizing matroid with $Wu=b$.
+
+The smallest face of this basis polytope containing $x$ has dimension
+at most $m$, since otherwise it admits a two-sided nonzero direction
+at $x$ preserving $W$. Every edge of a matroid basis polytope
+changes just two coordinates. Indeed, for bases differing by more than
+one exchange, a symmetric exchange gives the same midpoint using
+two different vertices, which is impossible for an edge. A face of
+dimension $d$ has its direction space spanned by $d$ edge directions,
+so it varies on at most $2d$ coordinates. Choose any basis $A$ at
+a vertex of the smallest face. Then
+\[
+ \|\ind_A-x\|_1\le 2m,\quad
+ \|W(A)-b\|_\infty\le 2m\Delta,\quad
+ D(W(A),b')\le m+D(b,b').
+\]
+On each exact fibre $a_t$ and $a$ have the same minimizers.
+Proposition~\ref{prop:near} for $a_t$ yields the first assertion by
+the triangle inequality since $\|\ind_A-\ind_B\|_1=2|A\setminus B|$.
+This also proves Theorem~\ref{thm:linear}.
+
+For the second assertion $b$ is itself attained by a basis.
+Perturb $a(U)$ to
+$a(U)-\eta|U\cap C|$. For sufficiently small positive $\eta$, $C$
+is uniquely optimal at $b$ and all new integral minimizers at $b'$
+remain old minimizers. Choose one optimal marginal vertex at $b$ for
+this perturbed valuation. Apply the first assertion to that same vertex
+with targets $b$ and $b'$ and use the triangle inequality.
+\end{proof}
+
+Extremality refers to the marginal polytope. For positive even $r$, take a
+uniform rank-$r$ matroid on two disjoint $r$-sets, zero cost and a
+single weight counting the first set, with target $r/2$. The equal
+mixture of the two sets is a vertex in distribution space since the
+constraints fix the probabilities on its support. Its marginal
+is at distance $r$ from every basis.
+
+\begin{corollary}\label{cor:edge}
+Every edge of the convex hull of optimal basis indicators at
+weight $b$ has Hamming length at most $2P$. This includes the
+integer hull at zero cost.
+\end{corollary}
+\begin{proof}
+Add a sufficiently small linear perturbation exposing the edge
+among the optimal integral bases. The exact integer minima are now
+precisely the endpoints $B_1,B_2$, since a segment between binary
+vectors contains no other binary point. Call the new valuation
+$a^0$, and denote its optimal marginal set at $b$ by $Q^0$.
+Write $D_i(x)=\|x-\ind_{B_i}\|_1$, which on the unit cube equals
+$|B_i|+\sum_e(1-2\ind_{B_i}(e))x_e$. In particular its expectation
+is determined by the marginal.
+For each $i$, break ties in favour of $B_i$ by adding a small
+positive multiple of $D_i$ to $a^0$ on indicators. Finiteness of
+the vertices of the feasible distribution polytope guarantees that
+every perturbed LP minimizer still minimizes the old $a^0$ cost.
+Among the exact integer minima the new objective selects $B_i$
+uniquely, again by finiteness.
+By Theorem~\ref{thm:val} there is $x_i\in Q^0$ with $D_i(x_i)\le P$.
+
+Suppose $\ell=\|\ind_{B_1}-\ind_{B_2}\|_1>2P$. Then
+$D_1(x_1)\le P<\ell/2<\ell-P\le D_1(x_2)$ by the triangle
+inequality. The segment $[x_1,x_2]$ therefore meets
+$D_1(x)=\ell/2$.
+Take a vertex $x$ of the nonempty slice
+$Q^0\cap\{x:D_1(x)=\ell/2\}$.
+This need not be a vertex of $Q^0$. Applying the dimension
+argument to the pricing matroid with the additional affine equation bounds the number of its
+fractional coordinates by $2(m+1)$. Choose a random basis $A$
+of the price-minimizing matroid with mean $x$. Then
+\[
+ \mathbb E\|\ind_A-x\|_1=\sum_e2x_e(1-x_e)\le m+1\le 2m.
+\]
+Choose a realization attaining at most this bound. Since
+$\|W(A)-b\|_\infty\le 2m\Delta$, we have $D(W(A),b)\le m$. Apply
+Proposition~\ref{prop:near} with the original $m$ weight rows and
+the prices for $a^0$ at $b$. The additional equation served only
+to choose $x$. Some optimal integer basis for $a^0$ at $b$ has
+indicator within $P$ of $x$. Both endpoints have distance at least
+$\ell/2$, a contradiction.
+\end{proof}

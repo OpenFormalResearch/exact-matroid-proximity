@@ -1,0 +1,107 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=28mm,top=24mm,bottom=26mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Strong proximity for exact optimization over valuated matroids},pdfauthor={},pdfsubject={Unsigned AI-generated research draft for review}}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\ind}{\mathbf1}
+\newcommand{\PI}{P_{\mathrm{ind}}}
+\newcommand{\R}{\mathbb R}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\tr}{tr}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\cB}{\mathcal B}
+\DeclareMathOperator{\conv}{conv}
+\allowdisplaybreaks
+\title{\bfseries Strong proximity for exact optimization\\over valuated matroids}
+\author{}
+\date{\small AI-generated research draft for human review \quad $\cdot$ \quad 1 January 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+Intersect a matroid basis polytope with $m$ linear equations whose
+integer coefficients have absolute value at most $\Delta$. Fix any
+real linear objective and any optimal vertex of this slice. If a
+basis satisfies the equations, a minimum-cost such basis lies
+within $\ell_1$ distance $(1+m\Delta)^{O(m)}$ of the specified vertex.
+This answers the optimization question of Eisenbrand, Rohwedder
+and W\k{e}grzycki in its vertex formulation. For valuated matroids
+we prove the bound for vertices of the set of optimal marginals.
+We also prove sensitivity
+under changes of the right-hand side, a bound on edge lengths in the
+integer hull, and corresponding proximity bounds for real-valued
+M-convex functions on finite integer domains.
+The proof assigns a cost-nonincreasing exchange to each cell of a
+transportation problem. A short zero-sum block determines a mixture
+of these exchanges with integral expected counts. Realizing the counts
+gives a closer basis without increasing cost, even when the exchanges
+cannot be made simultaneously.
+\end{abstract}
+
+\section{The proximity question}
+Fix integers $m,\Delta\ge1$ and a matrix $W\in\Z^{m\times E}$ with
+$|W_{ij}|\le\Delta$ on a finite set $E$. Write $W(B)=W\ind_B$.
+Throughout put
+\[
+ T=(2\Delta+1)^m,\quad L=(4m\Delta+1)^m,\quad
+ P=2m+2L(T^2+m),\quad D(b,b')=\left\lceil
+ \frac{\|b-b'\|_\infty}{2\Delta}\right\rceil.
+\]
+
+\begin{theorem}\label{thm:linear}
+Let $Q$ be the convex hull of the basis indicators of a matroid on
+$E$, $b\in\R^m$ and $c\in\R^E$. Suppose $x$ is an optimal vertex for
+\[
+ \min\{c^\top u:u\in Q,\;Wu=b\}.
+\]
+For every $b'\in\Z^m$ attained by a basis, some minimum-cost basis $B$
+subject to $W(B)=b'$ satisfies
+\[
+ \|x-\ind_B\|_1\le P+2L D(b,b').
+\]
+\end{theorem}
+At $b'=b$ the bound is independent of the rank, the ground set, the
+target and the magnitudes or denominators of the costs. Eisenbrand,
+Rohwedder and W\k{e}grzycki \cite{erw} proved the feasibility version
+and asked on page 4 of the second arXiv version of their FOCS paper whether strong proximity holds
+for optimization with real costs. Appending a discretized cost as
+another weight need not keep the parameters bounded. A vertex
+assumption matters even for a uniform matroid with zero weights and
+costs, where the centre of the hypersimplex of rank $r$ on $2r$
+elements has distance $r$ from every basis.
+
+The optimization question does not repeat the vertex condition.
+Following the quantifier in \cite[Theorem 2]{erw}, we specify the
+vertex first and allow the integer optimum to depend on it.
+The same statement for arbitrary optimal points would fail by the
+example above.
+
+Eisenbrand, Rohwedder and W\k{e}grzycki
+\cite[Lemmas 8 and 12--14]{erw} use equal-weight classes and, in
+the proof of Lemma 14, average exchanges to obtain integral class
+counts. We use cost-nonincreasing exchanges and assign probabilities
+according to their capacities. For each pair of types
+we certify a flow capacity $r$ by exhibiting a replacement of that
+size that does not increase cost. A short zero-sum block of the flow
+uses, say, $\lambda$ units of this cell. We make the full replacement
+with probability $\lambda/r$ when $r>0$. The charge assigned to this cell over
+the entire flow is at most one. If the two bases are far apart,
+there are enough disjoint blocks that one has total charge at most one. Integrality at the resulting
+type counts then gives a single basis of no greater cost strictly
+closer to the reference basis.
+The cost argument below uses the exchange inequality throughout and
+therefore covers nonadditive costs on bases satisfying the valuated
+exchange axiom.
+
+\input{exchange}
+\input{mixture}
+\input{proximity}
+\input{extensions}
+\input{sources}
+\end{document}
+

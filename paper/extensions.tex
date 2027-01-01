@@ -1,0 +1,122 @@
+\section{Integer domains}
+Let $F$ be a real function on a nonempty finite set $\mathcal D\subset
+\Z^n$ of vectors with the same coordinate sum. Suppose that for
+$u,v\in\mathcal D$ and $u_i>v_i$ there is a $j$ with $u_j<v_j$
+such that the two exchanged vectors belong to $\mathcal D$ and
+\[
+ F(u-e_i+e_j)+F(v+e_i-e_j)\le F(u)+F(v).
+\]
+This is the M-convex exchange axiom \cite{murota}. Let $\bar F$
+be the minimum expected cost at a prescribed mean in $\conv\mathcal D$.
+Use $n$ columns for $W$.
+
+\begin{corollary}\label{cor:mc}
+Suppose that $x$ is an extreme point of the minimizers of $\bar F$
+on $Wt=b$, and $b'$ is attained on $\mathcal D$. There is an
+$F$-minimizer $y\in\mathcal D$ subject to $Wy=b'$ with
+$\|x-y\|_1\le P+2LD(b,b')$. The discrete sensitivity assertion of
+Theorem~\ref{thm:val} also holds for these vectors.
+\end{corollary}
+\begin{proof}
+Subtract the vector of coordinate minima, adjusting both targets by
+the same translation under $W$. This leaves the distances and the
+exchange inequalities unchanged. Coordinates of width zero need
+no copies. The translated function at a translated vector takes
+its original value.
+Writing $\mathcal D$ for the translated domain, make
+$\max_{u\in\mathcal D}u_i$ distinct copies in class $i$, each
+carrying column $W_i$. Let $\pi$ sum the coordinates in each class.
+Use as bases all sets $X$ with $\pi\ind_X\in\mathcal D$, charged
+$F(\pi\ind_X)$. This is a valuation. For $e\in X\setminus Y$, if
+some $f\in Y\setminus X$ has the same class, exchange within it.
+Otherwise the class of $e$ has strictly larger count in $X$.
+Apply the exchange axiom to counts and take a copy in $Y\setminus X$
+from the deficit class.
+
+Every distribution on counts lifts to bases and every basis
+distribution projects to counts with costs unchanged. The optimal
+mean set in count space is precisely $\pi Q_b$. Since $x$ is extreme
+in this projection, its inverse image in $Q_b$ is a nonempty face.
+Choose a vertex there and apply Theorem~\ref{thm:val}. Projection
+contracts $\ell_1$ distance. For discrete sensitivity lift the
+specified minimizer arbitrarily and use the second assertion.
+\end{proof}
+
+A long edge in count space can contain many integer points. For
+example $\{(i,n-i):0\le i\le n,\ i\in\Z\}$ with zero cost and zero
+weights gives length $2n$. A related statement does survive.
+
+\begin{corollary}\label{cor:primitive}
+Every lattice point in the convex hull of the discrete minimizers
+at a fixed attainable target is itself a discrete minimizer.
+Along each edge of the convex hull of optimal discrete solutions,
+consecutive optimal integer points have distance at most $2P$
+in $\ell_1$. In particular the primitive edge direction satisfies
+the same bound.
+\end{corollary}
+\begin{proof}
+For the first assertion write the lattice point as the mean of a
+distribution on discrete minimizers and lift it to the copy matroid.
+The expected class counts are integers, so Lemma~\ref{lem:fibre}
+realizes the given counts with cost at most the minimum. They
+satisfy the same weight equations, proving equality.
+
+Expose the edge and lift its exposing functional by $\pi$. Its
+inverse image in the binary optimal hull is a face projecting onto
+the edge. Follow a vertex path in this face between lifts of the
+endpoints. Each step projects to two optimal integer points at
+distance at most $2P$ by Corollary~\ref{cor:edge}. Any gap
+between successive optimal points on the segment must be crossed
+by a step of the path, even if the projected path repeats points
+or backtracks. By the first assertion, each such gap is precisely
+one primitive lattice step.
+\end{proof}
+
+\section{Two applications}
+The following two applications are proved here on paper.
+
+\paragraph{Inequalities.}
+Compare the feasibility reduction in \cite[Section 6, p.~16]{erw}.
+For inequalities $Wt\le b$ with integer targets, introduce a pair
+of nonnegative integer coordinates $s_i,t_i'$ of zero cost and
+fixed sum $N_i$ for each row, writing $(Wt)_i+s_i=b_i$.
+On the finite domain $\mathcal D$ choose an integer
+$N_i\ge\max\{0,\max(b_i,b'_i)-\min_{u\in\mathcal D}(Wu)_i\}$.
+The product exchange axiom holds, and the lower convex extension
+on this product keeps the original value by independent lifting.
+The added means are uniquely determined by the original mean on
+each slice. The same bounds therefore hold for proximity and
+sensitivity in the original coordinates.
+
+\paragraph{Algorithmic consequence.}
+We adapt the count enumeration in \cite[Section 3]{erw} to
+optimization. For weighted intersection at prescribed label
+counts, compare \cite[Lemma 15]{lox}.
+For a matroid with an independence oracle and rational linear costs,
+with the integer matrix and target in binary, use exact rational
+arithmetic to
+optimize the continuous relaxation and obtain an optimal vertex by
+the separation--optimization equivalence, using greedy optimization
+for the basis polytope \cite{gls,schrijver}. Its rank inequalities
+have polynomial encoding length, as do the additional equalities. Fix the optimal
+value and optimize coordinates successively in case of ties.
+Each restriction selects a face of the original rational slice,
+so the fixed values have polynomial encoding length.
+An empty relaxation certifies infeasibility.
+For each of at most $T$ column types compute the total at the vertex.
+Enumerate integer counts within $P$ of these totals, testing the exact
+weight equations, total rank and the lower and upper bounds
+given by zero and the class sizes. Each nonnegative count vector of
+the right total gives a weighted matroid intersection instance with
+a partition matroid, seeking a common independent set of full rank
+of minimum cost. At full rank all part capacities are tight, since
+they sum to the rank. By Theorem~\ref{thm:linear}, the best basis found
+is optimal and failure in every fibre certifies integer infeasibility.
+There are at most $(2P+2)^T$ weighted matroid intersection instances,
+each solvable in polynomial time \cite{schrijver}, giving fixed-parameter tractability
+in $m,\Delta$. This dependence is compatible with the oracle
+lower bound against pseudopolynomial algorithms for exact matroid
+basis \cite[Theorem 1.3]{dks}. This enumeration does not imply a singly exponential
+running time. The complexity statement uses linear costs with finite
+encoding, while the proximity results permit arbitrary real costs.
+

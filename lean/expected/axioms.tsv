@@ -1,0 +1,1153 @@
+MODULE	EF.Defs	14	0
+MODULE	EF.SelectMin	25	1
+MODULE	EF.Select	9	0
+MODULE	EF.Rank	2	0
+MODULE	EF.Cut	19	0
+MODULE	EF.FlowBase	19	4
+MODULE	EF.FlowHall	7	10
+MODULE	EF.FlowRoute	2	0
+MODULE	EF.FlowCount	10	4
+MODULE	EF.Flow	1	0
+MODULE	EF.Network	17	0
+MODULE	EF.IntervalSets	5	0
+MODULE	EF.Interval	6	0
+MODULE	EF.Tight	2	0
+MODULE	EF.Core	3	0
+MODULE	EF.Segment	20	1
+MODULE	EF.Count	6	4
+MODULE	EF.PushBase	11	1
+MODULE	EF.PushLabel	6	1
+MODULE	EF.PushProject	9	2
+MODULE	EF.FuseSteps	20	3
+MODULE	EF.FuseOpt	15	0
+MODULE	EF.FuseMove	14	0
+MODULE	EF.Fuse	1	0
+MODULE	EF.Push	1	0
+MODULE	EF.Measure	13	4
+MODULE	EF.Transfer	5	1
+MODULE	EF.JensenPair	14	5
+MODULE	EF.Jensen	3	0
+MODULE	EF.Support	4	0
+MODULE	EF.Rounding	2	0
+MODULE	EF.PairRound	5	0
+MODULE	EF.MixCell	5	0
+MODULE	EF.Mix	14	1
+MODULE	EF.SmallLight	1	0
+MODULE	EF.SmallRows	9	3
+MODULE	EF.SmallCharge	9	4
+MODULE	EF.Pad	6	0
+MODULE	EF.PadFlow	9	4
+MODULE	EF.SmallApply	2	0
+MODULE	EF.SteinSparse	10	7
+MODULE	EF.SteinBox	19	4
+MODULE	EF.SteinOrder	14	0
+MODULE	EF.Stein	3	0
+MODULE	EF.Small	2	0
+MODULE	EF.Matroid	8	0
+MODULE	EF.Main	3	0
+MODULE	EF.WeightBase	3	0
+MODULE	EF.WeightParts	6	0
+MODULE	EF.Weight	3	0
+MODULE	EF.Distance	2	0
+MODULE	EF.Types	12	2
+MODULE	EF.Nearby	3	0
+MODULE	EF.Average	0	0
+MODULE	EF.SteinPermutation	4	0
+MODULE	EF.Discrete	0	0
+MODULE	EF.LPDefs	11	26
+MODULE	EF.LPStep	3	1
+MODULE	EF.LPSpan	6	0
+MODULE	EF.LPSwap	19	0
+MODULE	EF.LPZeroMove	11	1
+MODULE	EF.LPBridge	10	2
+MODULE	EF.LPZero	2	0
+MODULE	EF.LPDistMarginal	4	0
+MODULE	EF.LPDist	5	0
+MODULE	EF.LPSparse	2	0
+MODULE	EF.LPDualElim	12	3
+MODULE	EF.LPDual	6	0
+MODULE	EF.LPProximity	3	1
+MODULE	EF.Continuous	0	0
+MODULE	EF.LPLinear	6	0
+MODULE	EF.Linear	0	0
+MODULE	EF.LPExist	6	3
+MODULE	EF.LPTie	1	0
+MODULE	EF.LPSensitivity	2	0
+MODULE	EF.Sensitivity	0	0
+MODULE	EF.SharpBlock	5	0
+MODULE	EF.SharpLength	2	0
+MODULE	EF.SharpDistance	8	0
+MODULE	EF.SharpLPMean	9	0
+MODULE	EF.SharpLP	3	1
+MODULE	EF.SharpRank	18	9
+MODULE	EF.SharpEffective	5	1
+MODULE	EF.SharpSensitivity	3	0
+MODULE	EF.LPSmallFace	2	0
+MODULE	EF.LPSide	5	0
+MODULE	EF.LPCenterMix	4	1
+MODULE	EF.LPCenter	10	22
+MODULE	EF.LPEdge	1	0
+MODULE	EF.Extended	0	0
+MODULE	EF.SharpFace	5	0
+MODULE	EF.SharpFaceDistance	5	3
+MODULE	EF.SharpCenter	3	0
+MODULE	EF.SharpSide	1	0
+MODULE	EF.SharpEdge	1	0
+MODULE	EF.SharpLinear	2	0
+MODULE	EF.WalkMetric	17	2
+MODULE	EF.WalkExpose	9	0
+MODULE	EF.WalkStep	16	0
+MODULE	EF.WalkTrace	25	0
+MODULE	EF.WalkConvex	13	0
+MODULE	EF.Walk	4	0
+MODULE	EF.GridLift	17	4
+MODULE	EF.GridSlots	17	5
+MODULE	EF.GridRank	9	3
+MODULE	EF.GridBound	15	0
+MODULE	EF.GridMetric	12	3
+MODULE	EF.GridPath	30	0
+MODULE	EF.GridLocal	6	0
+MODULE	EF.GridSelection	4	3
+MODULE	EF.GridSensitivity	1	0
+MODULE	EF.GridLP	18	3
+MODULE	EF.GridSample	4	0
+MODULE	EF.GridVertex	2	0
+MODULE	EF.GridProximity	2	0
+MODULE	EF.GridTransfer	2	0
+MODULE	EF.GridPin	9	4
+MODULE	EF.GridBox	2	0
+MODULE	EF.GridAffine	8	0
+MODULE	EF.GridAny	5	0
+MODULE	EF.GridHull	4	0
+MODULE	EF.GridDecompose	3	0
+MODULE	EF.GridAverage	5	0
+MODULE	EF.GridDistribution	1	0
+MODULE	X09Targets	8	3
+MODULE	X09Polytope	7	6
+MODULE	X09Valuation	4	3
+MODULE	FC7Geometry	4	0
+MODULE	FC7Perturb	5	0
+MODULE	FC7Edge	6	5
+MODULE	FC7Hamming	13	0
+MODULE	FC8Bound	11	0
+MODULE	FC8Mean	11	11
+MODULE	FC8Corollary	4	0
+MODULE	FC9Basic	4	22
+MODULE	FC9Face	6	2
+MODULE	FC9Step	8	0
+MODULE	FC9Saturation	7	0
+MODULE	FC9Gap	4	0
+MODULE	FC9Primitive	5	0
+MODULE	FC9Edge	6	0
+CONST	EF.Defs	EF.Selector.force	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Defs	EF.Selector.casesOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Defs	EF.Selector.shrink	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Defs	EF.Selector	inductive	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Defs	EF.Selector.price	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Defs	EF.Selector.recOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Defs	EF.Selector.mem	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Defs	EF.Valued	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Defs	EF.Selector.rec	recursor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Defs	EF.Selector.forced	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Defs	EF.Selector.mk	constructor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Defs	EF.Selector.root	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Defs	EF.Selector.mk._flat_ctor	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Defs	EF.Selector.allowed	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Admissible.mem	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Best.mk._flat_ctor	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Best.close	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Best.root	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Admissible.mk	constructor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Admissible.forced	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Best.rec	recursor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Admissible.swap	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Admissible.allowed	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Best	inductive	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Best.mk	constructor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Best.casesOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Admissible	inductive	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Admissible.casesOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Best.light	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Admissible.rec	recursor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Admissible.mk._flat_ctor	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.penalty	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Best.fit	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Best.recOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.baseline	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Admissible.recOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.Best.cheap	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	EF.Selection.best	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SelectMin	_private.EF.SelectMin.0.EF.Selection.Best.root._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.Select	_private.EF.Select.0.EF.Selection.Best.survive._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.Select	_private.EF.Select.0.EF.Selection.Best.survive._proof_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.Select	EF.Selection.replace_sum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Select	EF.Selection.labels	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Select	EF.select	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Select	EF.Selection.prices	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Select	EF.Selection.Best.survive	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Select	EF.Selection.Labels	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Select	_private.EF.Select.0.EF.Selection.Best.survive._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.Rank	EF.Valued.card_eq	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Rank	EF.Valued.card_eq._unary	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Cut	_private.EF.Cut.0.EF.Selector.lost._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.Cut	EF.Selector.lost	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Cut	EF.Parts.total	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Cut	EF.Parts.cover	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Cut	EF.Parts.mk	constructor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Cut	EF.Parts.separated	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Cut	EF.Selector.cut	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Cut	EF.Parts.block_subset	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Cut	EF.Parts	inductive	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Cut	EF.Parts.casesOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Cut	EF.Selector.missing	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Cut	EF.Selector.row	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Cut	EF.Parts.rec	recursor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Cut	EF.Parts.mk._flat_ctor	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Cut	EF.Parts.mass	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Cut	_private.EF.Cut.0.EF.Parts.outside._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.Cut	EF.Parts.recOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Cut	EF.Parts.group_subset	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Cut	EF.Parts.outside	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowBase	EF.Flow.Copy	def	false	false	
+CONST	EF.FlowBase	EF.Flow.Left	def	false	false	
+CONST	EF.FlowBase	EF.Flow.copies	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowBase	EF.Flow.Arc	def	false	false	
+CONST	EF.FlowBase	EF.Flow.Right	def	false	false	
+CONST	EF.FlowBase	EF.Flow.mem_rectangle	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowBase	EF.Flow.card_rectangle	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowBase	EF.Flow.copies.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowBase	EF.Flow.nbr	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowBase	EF.Flow.rectangle.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowBase	EF.Flow.card_copy	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowBase	EF.Flow.within	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowBase	EF.Flow.adjacency.match_1	def	false	false	
+CONST	EF.FlowBase	EF.Flow.nbr.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowBase	EF.Flow.mem_copies	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowBase	EF.Flow.rectangle	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowBase	EF.Flow.adjacency	def	false	false	
+CONST	EF.FlowBase	EF.Flow.mem_nbr	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowBase	EF.Flow.card_copies	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowHall	EF.Flow.matching	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowHall	EF.Flow.rows	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowHall	EF.Flow.cols	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowHall	EF.Flow.hall	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowHall	EF.Flow.apart	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowHall	_private.EF.FlowHall.0.EF.Flow.hall._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowHall	EF.Flow.cover	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowRoute	EF.Flow.full	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowRoute	EF.Flow.route	theorem	false	false	Classical.choice
+CONST	EF.FlowCount	EF.Flow.cell.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowCount	_private.EF.FlowCount.0.EF.Flow.cols_exact._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowCount	EF.Flow.cell	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowCount	EF.Flow.card_single	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowCount	EF.Flow.capacity	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowCount	_private.EF.FlowCount.0.EF.Flow.cols_exact._simp_1_2	theorem	true	false	propext
+CONST	EF.FlowCount	EF.Flow.rows_exact	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowCount	EF.Flow.mem_cell	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowCount	EF.Flow.cols_exact	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FlowCount	EF.Flow.cell.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Flow	EF.transport	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Network	EF.Selector.route	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Network	EF.Cell.drop_sub	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Network	EF.Cell.recOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Network	EF.Cell.rec	recursor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Network	EF.Cell.basis	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Network	EF.Selector.cell	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Network	EF.Cell	inductive	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Network	EF.Selector.network	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Network	EF.Cell.price	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Network	EF.reassemble	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Network	EF.cell_of_basis	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Network	EF.Cell.drop_size	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Network	EF.Cell.mk._flat_ctor	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Network	EF.Cell.mk	constructor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Network	EF.Cell.casesOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Network	EF.Cell.add_sub	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Network	EF.Cell.add_size	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.IntervalSets	EF.Interval.allowed	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.IntervalSets	EF.Interval.fixed	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.IntervalSets	EF.Interval.down	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.IntervalSets	EF.Interval.advance	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.IntervalSets	EF.Interval.up	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Interval	EF.Valued.interpolate	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Interval	EF.Valued.interpolate._unary	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Interval	_private.EF.Interval.0.EF.Valued.interpolate._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.Interval	_private.EF.Interval.0.EF.Valued.interpolate._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.Interval	_private.EF.Interval.0.EF.Valued.interpolate._proof_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.Interval	_private.EF.Interval.0.EF.Valued.interpolate._proof_1_4	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.Tight	EF.realize	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Tight	EF.Cell.trim	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Core	EF.Valued.exactFlow	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Core	EF.exchangeFlow	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Core	EF.Valued.network	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Segment	EF.Mix.label	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Segment	EF.Mix.shared	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Segment	EF.Between	inductive	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Segment	EF.Between.swap	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Segment	EF.Between.mk._flat_ctor	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Segment	EF.Between.right	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Segment	EF.Between.mk	constructor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Segment	EF.Between.casesOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Segment	EF.Mix.distinct	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Segment	EF.Mix.groups	def	false	false	propext,Quot.sound
+CONST	EF.Segment	EF.Mix.fibers	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Segment	EF.Mix.labeled	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Segment	EF.Valued.window	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Segment	EF.window	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Segment	EF.Between.recOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Segment	EF.Between.rec	recursor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Segment	EF.Between.left	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Segment	EF.Between.lo	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Segment	EF.Between.hi	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Segment	EF.Mix.apart	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Count	EF.counts	def	false	false	propext,Quot.sound
+CONST	EF.Count	EF.fuse	def	false	false	propext,Quot.sound
+CONST	EF.Count	EF.Step	def	false	false	
+CONST	EF.Count	EF.fuse.eq_1	theorem	false	false	propext,Quot.sound
+CONST	EF.Count	EF.fuse_apply	theorem	false	false	propext,Quot.sound
+CONST	EF.Count	EF.Projected	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushBase	_private.EF.PushBase.0.EF.Push.start._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushBase	EF.Push.absent	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushBase	EF.Push.own	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushBase	EF.counts.eq_1	theorem	false	false	propext,Quot.sound
+CONST	EF.PushBase	EF.Push.swap	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushBase	_private.EF.PushBase.0.EF.Push.swap._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushBase	EF.Push.count_insert	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushBase	EF.Push.raw	def	false	false	
+CONST	EF.PushBase	EF.Push.start	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushBase	_private.EF.PushBase.0.EF.Push.start._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.PushBase	_private.EF.PushBase.0.EF.Push.start._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	EF.PushLabel	EF.Push.tag.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushLabel	EF.Push.small	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushLabel	EF.Push.tag	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushLabel	EF.Push.relabel	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushLabel	EF.Push.tag_insert	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushLabel	EF.Push.tag_empty	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushProject	EF.counts.congr_simp	theorem	false	false	propext,Quot.sound
+CONST	EF.PushProject	EF.Push.merged	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushProject	EF.Push.full	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushProject	EF.Push.right	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushProject	EF.Push.transfer	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushProject	EF.Push.project	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushProject	EF.Push.support	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushProject	EF.Push.left	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PushProject	EF.Push.Merge	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FuseSteps	EF.Fusion.to_left	theorem	false	false	
+CONST	EF.FuseSteps	_private.EF.FuseSteps.0.EF.Step.join._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.FuseSteps	_private.EF.FuseSteps.0.EF.Step.balance._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.FuseSteps	EF.Fusion.outside	theorem	false	false	
+CONST	EF.FuseSteps	EF.Step.incoming	theorem	false	false	propext
+CONST	EF.FuseSteps	_private.EF.FuseSteps.0.EF.Fusion.lift_surplus._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.FuseSteps	EF.Fusion.original	theorem	false	false	propext,Quot.sound
+CONST	EF.FuseSteps	_private.EF.FuseSteps.0.EF.Fusion.lift_step._simp_1_2	theorem	true	false	propext
+CONST	EF.FuseSteps	EF.Fusion.to_right	theorem	false	false	propext
+CONST	EF.FuseSteps	EF.Step.away	theorem	false	false	propext
+CONST	EF.FuseSteps	_private.EF.FuseSteps.0.EF.Fusion.lift_step._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	EF.FuseSteps	EF.Fusion.lift_surplus	theorem	false	false	propext,Quot.sound
+CONST	EF.FuseSteps	EF.Step.out	theorem	false	false	propext
+CONST	EF.FuseSteps	EF.Step.same	theorem	false	false	propext,Quot.sound
+CONST	EF.FuseSteps	EF.Fusion.fiber	theorem	false	false	propext
+CONST	EF.FuseSteps	EF.Step.join	theorem	false	false	propext,Quot.sound
+CONST	EF.FuseSteps	EF.Step.balance	theorem	false	false	propext,Quot.sound
+CONST	EF.FuseSteps	EF.Fusion.toIndex.eq_1	theorem	false	false	
+CONST	EF.FuseSteps	EF.Fusion.toIndex	def	false	false	
+CONST	EF.FuseSteps	EF.Fusion.lift_step	theorem	false	false	propext,Quot.sound
+CONST	EF.FuseOpt	EF.Fusion.Best.tie	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FuseOpt	_private.EF.FuseOpt.0.EF.Fusion.Best.closed._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.FuseOpt	EF.Fusion.best	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FuseOpt	_private.EF.FuseOpt.0.EF.Fusion.Best.visible._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.FuseOpt	EF.Fusion.Best.visible	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FuseOpt	EF.Fusion.Best.cheap	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FuseOpt	EF.Fusion.Best.mem	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FuseOpt	EF.Fusion.Best.rec	recursor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FuseOpt	EF.Fusion.Best.recOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FuseOpt	_private.EF.FuseOpt.0.EF.Fusion.Best.visible._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.FuseOpt	EF.Fusion.Best	inductive	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FuseOpt	EF.Fusion.Best.mk._flat_ctor	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FuseOpt	EF.Fusion.Best.closed	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FuseOpt	EF.Fusion.Best.casesOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FuseOpt	EF.Fusion.Best.mk	constructor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FuseMove	_private.EF.FuseMove.0.EF.Fusion.move._proof_1_6	theorem	true	false	propext,Quot.sound
+CONST	EF.FuseMove	_private.EF.FuseMove.0.EF.Fusion.move._proof_1_8	theorem	true	false	propext,Quot.sound
+CONST	EF.FuseMove	_private.EF.FuseMove.0.EF.Fusion.move._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.FuseMove	_private.EF.FuseMove.0.EF.Fusion.move._proof_1_7	theorem	true	false	propext,Quot.sound
+CONST	EF.FuseMove	_private.EF.FuseMove.0.EF.Fusion.remaining._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.FuseMove	_private.EF.FuseMove.0.EF.Fusion.remaining._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.FuseMove	_private.EF.FuseMove.0.EF.Fusion.remaining._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	EF.FuseMove	_private.EF.FuseMove.0.EF.Fusion.move._proof_1_4	theorem	true	false	propext,Quot.sound
+CONST	EF.FuseMove	EF.Fusion.move	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.FuseMove	_private.EF.FuseMove.0.EF.Fusion.remaining._proof_1_4	theorem	true	false	propext,Quot.sound
+CONST	EF.FuseMove	_private.EF.FuseMove.0.EF.Fusion.move._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.FuseMove	_private.EF.FuseMove.0.EF.Fusion.move._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	EF.FuseMove	EF.Fusion.remaining	theorem	false	false	propext,Quot.sound
+CONST	EF.FuseMove	_private.EF.FuseMove.0.EF.Fusion.move._proof_1_5	theorem	true	false	propext,Quot.sound
+CONST	EF.Fuse	EF.Projected.merge	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Push	EF.Valued.projected	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Measure	EF.Measure.avg	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Measure	EF.Measure.Fit	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Measure	EF.Measure.pool_total	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Measure	EF.Measure.avg_const	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Measure	EF.Measure.avg_continuous	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Measure	EF.Measure.Fit.cheap	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Measure	EF.Measure.compact	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Measure	EF.Measure.Fit.minimum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Measure	EF.Measure.pool	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Measure	EF.Measure.avg.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Measure	EF.Measure.pool.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Measure	EF.Measure.pool_nonneg	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Measure	EF.Measure.pooled	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Transfer	EF.Measure.Fit.improve	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Transfer	EF.Measure.transfer	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Transfer	EF.Measure.transfer.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Transfer	EF.Measure.avg_transfer	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Transfer	EF.Measure.transfer.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.JensenPair	_private.EF.JensenPair.0.EF.Jensen.drop._proof_1_4	theorem	true	false	propext,Quot.sound
+CONST	EF.JensenPair	_private.EF.JensenPair.0.EF.Jensen.drop._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.JensenPair	EF.Jensen.conserved	theorem	false	false	propext,Quot.sound
+CONST	EF.JensenPair	_private.EF.JensenPair.0.EF.Jensen.drop._proof_1_5	theorem	true	false	propext,Quot.sound
+CONST	EF.JensenPair	EF.Jensen.swap.eq_1	theorem	false	false	
+CONST	EF.JensenPair	EF.Jensen.drop	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.JensenPair	EF.Jensen.excess	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.JensenPair	_private.EF.JensenPair.0.EF.Jensen.conserved._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.JensenPair	EF.Jensen.pairSums	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.JensenPair	EF.Jensen.swap	def	false	false	
+CONST	EF.JensenPair	_private.EF.JensenPair.0.EF.Jensen.split	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.JensenPair	_private.EF.JensenPair.0.EF.Jensen.drop._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.JensenPair	_private.EF.JensenPair.0.EF.Jensen.drop._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	EF.JensenPair	EF.Jensen.sides	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Jensen	EF.Projected.jensen	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Jensen	EF.Projected.equalize._unary	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Jensen	EF.Projected.equalize	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Support	EF.Measure.opposite	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Support	EF.Measure.Fit.sides	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Support	EF.Measure.Fit.clean	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Support	_private.EF.Support.0.EF.Measure.Fit.clean._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.Rounding	EF.Projected.weighted	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Rounding	EF.Valued.round	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PairRound	_private.EF.PairRound.0.EF.Mix.round._proof_1_4	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.PairRound	EF.Mix.keep_mean	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PairRound	EF.Mix.label.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PairRound	_private.EF.PairRound.0.EF.Mix.round.match_1_1	def	true	false	
+CONST	EF.PairRound	EF.Mix.round	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.MixCell	EF.Mix.empty_row	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.MixCell	EF.Mix.empty_col	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.MixCell	EF.Mix.drop_col	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.MixCell	EF.Mix.cell_between	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.MixCell	EF.Mix.add_row	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Mix	EF.Mix.probability.eq_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Mix	EF.Mix.candidate	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Mix	_private.EF.Mix.0.EF.Mix.scale._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.Mix	EF.Mix.avg_cols	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Mix	EF.Mix.candidate.eq_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Mix	EF.Mix.avg_rows	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Mix	EF.Mix.combine	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Mix	EF.Mix.probability.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Mix	EF.Mix.candidate.match_1	def	false	false	
+CONST	EF.Mix	EF.Mix.nonneg	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Mix	EF.Mix.total	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Mix	EF.Mix.candidate.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Mix	EF.Mix.probability	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Mix	EF.Mix.scale	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SmallLight	EF.Small.light	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SmallRows	EF.Small.counts_sum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SmallRows	EF.Small.sum_all	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SmallRows	EF.Small.num_copies	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SmallRows	EF.Small.spread.eq_1	theorem	false	false	
+CONST	EF.SmallRows	EF.Small.counts_le	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SmallRows	EF.Small.counts	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SmallRows	EF.Small.spread	def	false	false	
+CONST	EF.SmallRows	EF.Small.Copy	def	false	false	
+CONST	EF.SmallRows	EF.Small.sum_selected	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SmallCharge	EF.Small.charge_sum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SmallCharge	EF.Small.charge_selected	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SmallCharge	EF.Small.active	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SmallCharge	EF.Small.charge	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SmallCharge	EF.Small.charge_nonneg	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SmallCharge	EF.Small.active_le	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SmallCharge	EF.Small.original_only	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SmallCharge	_private.EF.SmallCharge.0.EF.Small.active_le._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.SmallCharge	_private.EF.SmallCharge.0.EF.Small.active_le._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.Pad	EF.pad	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Pad	_private.EF.Pad.0.EF.pad._proof_1_4	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.Pad	_private.EF.Pad.0.EF.pad._proof_1_5	theorem	true	false	propext,Quot.sound
+CONST	EF.Pad	_private.EF.Pad.0.EF.pad._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.Pad	_private.EF.Pad.0.EF.pad._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	EF.Pad	_private.EF.Pad.0.EF.pad._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.PadFlow	EF.padFlow_iff	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PadFlow	EF.padDistance.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PadFlow	_private.EF.PadFlow.0.EF.padDistance_le_iff._simp_1_4	theorem	true	false	propext
+CONST	EF.PadFlow	EF.padDistance_le_iff	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PadFlow	EF.padFlow_distance	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PadFlow	_private.EF.PadFlow.0.EF.padDistance_le_iff._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.PadFlow	EF.padFlow	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.PadFlow	_private.EF.PadFlow.0.EF.padDistance_le_iff._simp_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.PadFlow	EF.padDistance	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SmallApply	EF.Small.fromShort	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SmallApply	EF.Small.coarse	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinSparse	EF.Stein.thin._unary	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinSparse	EF.Stein.Box	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinSparse	_private.EF.SteinSparse.0.EF.Stein.thin._simp_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.SteinSparse	EF.Stein.stop	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinSparse	EF.Stein.move	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinSparse	EF.Stein.thin	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinSparse	EF.Stein.stop.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinSparse	EF.Stein.relation	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinSparse	EF.Stein.stop_spec	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinSparse	EF.Stein.frac	def	false	false	propext,Quot.sound
+CONST	EF.SteinBox	EF.Stein.Prefixes.recOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinBox	EF.Stein.short_of_prefixes	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinBox	_private.EF.SteinBox.0.EF.Stein.short_of_prefixes._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinBox	_private.EF.SteinBox.0.EF.Stein.short_of_prefixes._proof_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinBox	_private.EF.SteinBox.0.EF.Stein.encode_inj._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.SteinBox	EF.Stein.Prefixes.card	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinBox	EF.Stein.Prefixes.sub	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinBox	_private.EF.SteinBox.0.EF.Stein.short_of_prefixes._proof_1_4	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinBox	_private.EF.SteinBox.0.EF.Stein.encode._proof_1	theorem	true	false	propext,Quot.sound
+CONST	EF.SteinBox	EF.Stein.encode._proof_2	theorem	false	false	propext,Quot.sound
+CONST	EF.SteinBox	EF.Stein.Prefixes.rec	recursor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinBox	EF.Stein.Prefixes.mk._flat_ctor	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinBox	EF.Stein.Prefixes.mk	constructor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinBox	EF.Stein.Prefixes.casesOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinBox	EF.Stein.encode_inj	theorem	false	false	propext,Quot.sound
+CONST	EF.SteinBox	_private.EF.SteinBox.0.EF.Stein.short_of_prefixes._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinBox	EF.Stein.encode	def	false	false	propext,Quot.sound
+CONST	EF.SteinBox	EF.Stein.Prefixes.mono	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinBox	EF.Stein.Prefixes	inductive	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinOrder	EF.Stein.has_zero	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinOrder	EF.Stein.balanced_of_zero	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinOrder	EF.Stein.chain	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinOrder	_private.EF.SteinOrder.0.EF.Stein.delete_one._simp_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.SteinOrder	EF.Stein.delete_one	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinOrder	_private.EF.SteinOrder.0.EF.Stein.delete_one._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinOrder	EF.Stein.chain._unary	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinOrder	EF.Stein.Balanced	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinOrder	EF.Stein.rational_prefixes	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinOrder	EF.Stein.norm_le	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinOrder	_private.EF.SteinOrder.0.EF.Stein.chain._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.SteinOrder	EF.Stein.balanced_small	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinOrder	_private.EF.SteinOrder.0.EF.Stein.chain._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.SteinOrder	_private.EF.SteinOrder.0.EF.Stein.chain._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	EF.Stein	EF.steinitz	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Stein	EF.minimalZeroLength	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Stein	EF.shortZero	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Small	EF.smallBlock	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Small	EF.smallBlockActive	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Matroid	EF.Valued.price	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Matroid	EF.modular_valued	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Matroid	EF.bases.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Matroid	EF.mem_bases	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Matroid	EF.exchange_weight	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Matroid	EF.symmetric_exchange	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Matroid	EF.bases	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Matroid	EF.mem_bases._simp_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Main	EF.greedyFlow	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Main	EF.modularFlow	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Main	EF.cost_cancel	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WeightBase	EF.Weight.matrix	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WeightBase	EF.Weight.partition	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WeightBase	EF.Weight.cancel	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WeightParts	EF.Weight.added	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WeightParts	EF.Weight.dropped	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WeightParts	EF.Weight.add_sub	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WeightParts	EF.Weight.drop_sub	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WeightParts	EF.Weight.progress	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WeightParts	EF.Weight.distance	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Weight	EF.weightDiff	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Weight	_private.EF.Weight.0.EF.weightCloser._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.Weight	EF.weightCloser	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Distance	EF.typedDistance	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Distance	EF.improve	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Types	_private.EF.Types.0.EF.decodeBound._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.Types	_private.EF.Types.0.EF.decode_injective._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.Types	EF.typeParts	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Types	EF.decode.eq_1	theorem	false	false	
+CONST	EF.Types	_private.EF.Types.0.EF.decode_exists._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.Types	_private.EF.Types.0.EF.decode_exists._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	EF.Types	EF.boxCard	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Types	EF.decode_injective	theorem	false	false	propext,Quot.sound
+CONST	EF.Types	EF.decode	def	false	false	
+CONST	EF.Types	EF.decode_exists	theorem	false	false	propext,Quot.sound
+CONST	EF.Types	EF.Box	def	false	false	
+CONST	EF.Types	EF.decodeBound	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Nearby	EF.nearby	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Nearby	EF.boundedDistance	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Nearby	EF.closest	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinPermutation	EF.steinitzPermutation	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinPermutation	_private.EF.SteinPermutation.0.EF.Stein.Prefixes.enumerate._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.SteinPermutation	EF.Stein.Prefixes.enumerate	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SteinPermutation	EF.steinitzRatPermutation	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDefs	EF.LP.inc	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDefs	EF.LP.Feas	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDefs	EF.LP.col	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDefs	EF.LP.Vertex	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDefs	EF.LP.varies	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDefs	EF.LP.marginal	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDefs	EF.LP.Optimal	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDefs	EF.LP.obj	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDefs	EF.LP.Vertex._proof_1	theorem	false	false	propext
+CONST	EF.LPDefs	EF.LP.Prob	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDefs	EF.LP.wt	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPStep	EF.LP.Step	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPStep	EF.LP.pair	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPStep	EF.LP.Cone	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSpan	_private.EF.LPSpan.0.EF.LP.pair_card._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSpan	EF.LP.pair_card	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSpan	_private.EF.LPSpan.0.EF.LP.Span.cover._simp_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.LPSpan	EF.LP.Span.cover	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSpan	EF.LP.Span.relation	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSpan	EF.LP.pair.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSwap	EF.LP.step_pair	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSwap	EF.LP.Swap.scale_avg	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSwap	EF.LP.Swap.add_cone	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSwap	EF.LP.marginal.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSwap	EF.LP.Swap.inc_swap	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSwap	EF.LP.Swap.scale_nonneg	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSwap	EF.LP.Swap.zero	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSwap	EF.LP.Swap.avg_pair	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSwap	EF.LP.inc.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSwap	EF.LP.Swap.reverse	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSwap	EF.LP.Swap.scale	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSwap	EF.LP.Swap.add_avg	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSwap	EF.LP.Swap.add	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSwap	EF.LP.step_sum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSwap	EF.LP.Swap.cone_pair	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSwap	EF.LP.Swap.scale_cone	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSwap	EF.LP.Cone.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSwap	EF.LP.inc.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSwap	EF.LP.Step.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPZeroMove	_private.EF.LPZeroMove.0.EF.LP.Perturb.wt_all._simp_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPZeroMove	EF.LP.Perturb.shift	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPZeroMove	EF.LP.marginal.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPZeroMove	EF.LP.Perturb.marg_shift	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPZeroMove	EF.LP.Perturb.columns	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPZeroMove	EF.LP.Perturb.radius	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPZeroMove	EF.LP.wt.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPZeroMove	EF.LP.Perturb.avg_shift	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPZeroMove	_private.EF.LPZeroMove.0.EF.LP.Perturb.wt_all	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPZeroMove	EF.LP.Perturb.feasible	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPZeroMove	_private.EF.LPZeroMove.0.EF.LP.Perturb.coordinate	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPBridge	EF.LP.toll	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPBridge	EF.LP.weight_eq	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPBridge	EF.LP.Prob.witness	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPBridge	EF.LP.toll.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPBridge	_private.EF.LPBridge.0.EF.LP.inc_dist._simp_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.LPBridge	EF.LP.toll_eq	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPBridge	EF.LP.inc_sum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPBridge	EF.LP.same_toll	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPBridge	EF.LP.dist_bound	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPBridge	EF.LP.inc_dist	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPZero	EF.LP.Vertex.zero	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPZero	EF.LP.Perturb.endpoints	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDistMarginal	EF.LP.Distance.constant	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDistMarginal	EF.LP.Distance.unit	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDistMarginal	EF.LP.Distance.box	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDistMarginal	EF.LP.Distance.distance	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDist	EF.LP.Distance.weight	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDist	EF.LP.Distance.moment	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDist	EF.LP.limits	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDist	EF.LP.col.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDist	EF.LP.Distance.error	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSparse	EF.LP.Vertex.sparse	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSparse	EF.LP.Vertex.reference	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDualElim	EF.LP.Dual.blend.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDualElim	EF.LP.Dual.avg_blend	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDualElim	EF.LP.Dual.value	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDualElim	EF.LP.Dual.value_blend	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDualElim	EF.LP.Dual.eliminate	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDualElim	EF.LP.Dual.blend	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDualElim	EF.LP.Dual.farkas	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDualElim	EF.LP.Dual.value.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDualElim	_private.EF.LPDualElim.0.EF.LP.Dual.avg_blend._simp_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.LPDualElim	EF.LP.Dual.interval	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDualElim	EF.LP.Dual.value_insert	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDualElim	EF.LP.Dual.coordinate	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDual	EF.LP.Dual.centered	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDual	EF.LP.Dual.multiplier	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDual	EF.LP.Optimal.dual_common	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDual	EF.LP.Dual.support_zero	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDual	EF.LP.Optimal.dual	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPDual	EF.LP.Dual.adjusted_mean	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPProximity	EF.LP.radius	def	false	false	propext
+CONST	EF.LPProximity	EF.LP.radius.eq_1	theorem	false	false	propext
+CONST	EF.LPProximity	EF.LP.proximity	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPLinear	EF.LP.Slice	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPLinear	EF.LP.Slice.lift	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPLinear	EF.LP.linear_expectation	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPLinear	EF.LP.obj.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPLinear	EF.LP.in_slice	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPLinear	EF.LP.exact_optimization	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPExist	EF.LP.Existence.compact_feas	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPExist	EF.LP.Existence.extreme	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPExist	EF.LP.Existence.optimal_max	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPExist	EF.LP.exists_vertex	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPExist	EF.LP.Existence.continuous_energy	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPExist	EF.LP.Existence.energy	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPTie	EF.LP.break_tie	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSensitivity	EF.LP.sensitivity	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSensitivity	EF.LP.atom_feasible	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpBlock	EF.Small.mixed	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpBlock	EF.Small.charge_length	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpBlock	EF.Small.genuine.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpBlock	EF.Small.genuine_univ	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpBlock	EF.Small.genuine	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpLength	EF.Small.strictLength	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpLength	_private.EF.SharpLength.0.EF.Small.strictLength._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpDistance	_private.EF.SharpDistance.0.EF.Small.no_diag._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.SharpDistance	EF.Small.no_diag	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpDistance	_private.EF.SharpDistance.0.EF.Small.off_diag._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpDistance	EF.sharpDistance	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpDistance	_private.EF.SharpDistance.0.EF.Small.off_diag._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpDistance	_private.EF.SharpDistance.0.EF.sharpDistance._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpDistance	EF.Small.off_diag	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpDistance	_private.EF.SharpDistance.0.EF.Small.no_diag._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.SharpLPMean	_private.EF.SharpLPMean.0.EF.LP.Distance.sum_zero._simp_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.SharpLPMean	EF.LP.Distance.centered_error	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpLPMean	EF.LP.Distance.pick	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpLPMean	EF.LP.Vertex.sharpReference	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpLPMean	EF.LP.Distance.centered	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpLPMean	EF.LP.Distance.sum_zero	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpLPMean	EF.LP.Distance.average_bound	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpLPMean	EF.LP.Distance.expected	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpLPMean	_private.EF.SharpLPMean.0.EF.LP.Vertex.sharpReference._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpLP	EF.LP.dictionary	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpLP	EF.LP.sharpProximity	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpLP	EF.LP.sharpRadius	def	false	false	propext
+CONST	EF.SharpRank	EF.LP.Covers	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpRank	_private.EF.SharpRank.0.EF.LP.eval_center._simp_1_3	theorem	true	false	propext,Quot.sound
+CONST	EF.SharpRank	EF.LP.restrictRows	def	false	false	
+CONST	EF.SharpRank	EF.LP.rows	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpRank	_private.EF.SharpRank.0.EF.LP.Covers.feasible._simp_1_2	theorem	true	false	
+CONST	EF.SharpRank	EF.LP.Covers.equalWeight	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpRank	EF.LP.forward	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpRank	EF.LP.rows.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpRank	EF.LP.evalRow.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpRank	EF.LP.effectiveRank_le	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpRank	EF.LP.eval_center	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpRank	EF.LP.evalRow	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpRank	EF.LP.effectiveRank	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpRank	EF.LP.Covers.feasible	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpRank	_private.EF.SharpRank.0.EF.LP.Covers.feasible._simp_1_3	theorem	true	false	propext,Quot.sound
+CONST	EF.SharpRank	EF.LP.Covers.vertex	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpRank	EF.LP.Covers.recover	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpRank	EF.LP.chooseRows	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpEffective	EF.LP.zero_adjusted	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpEffective	EF.LP.sharpRadius.eq_1	theorem	false	false	propext
+CONST	EF.SharpEffective	EF.LP.effectiveRadius.eq_1	theorem	false	false	propext
+CONST	EF.SharpEffective	EF.LP.effectiveProximity	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpEffective	EF.LP.effectiveRadius	def	false	false	propext
+CONST	EF.SharpSensitivity	EF.LP.dictionaryRadius	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpSensitivity	EF.LP.dictionarySensitivity	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpSensitivity	EF.LP.dictionaryProximity	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSmallFace	EF.LP.sparse_proximity	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSmallFace	_private.EF.LPSmallFace.0.EF.LP.sparse_proximity._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSide	EF.LP.Side.closed_ball	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSide	EF.LP.Side.perturb	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSide	EF.LP.Side.approximate	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSide	EF.LP.Side.compare	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPSide	EF.LP.close_side	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPCenterMix	EF.LP.Center.optimal	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPCenterMix	EF.LP.Center.average	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPCenterMix	EF.LP.Center.mix	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPCenterMix	EF.LP.Center.between	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPCenter	EF.LP.Center.rows	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPCenter	EF.LP.Center.rhs	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPCenter	EF.LP.Center.rows.match_1	def	false	false	
+CONST	EF.LPCenter	EF.LP.Center.distance	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPCenter	EF.LP.Center.slice	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPCenter	EF.LP.Center.constrained	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPCenter	EF.LP.Center.rows.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPCenter	EF.LP.Center.rows.eq_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPCenter	EF.LP.center	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPCenter	EF.LP.Center.score	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.LPEdge	EF.LP.exposed_pair	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpFace	EF.LP.Face.Fixed.split	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpFace	EF.LP.Face.vertex	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpFace	EF.LP.Face.Fixed.closed	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpFace	EF.LP.Face.Fixed	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpFace	EF.LP.Face.compact	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpFaceDistance	EF.LP.Face.straddle	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpFaceDistance	EF.LP.Face.dist	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpFaceDistance	EF.LP.Face.affine	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpFaceDistance	EF.LP.Face.diameter	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpFaceDistance	EF.LP.Face.continuous	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpCenter	EF.LP.Covers.recover_opt	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpCenter	EF.LP.Covers.forward_opt	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpCenter	EF.LP.effectiveCenter	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpSide	EF.LP.dictionarySide	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpEdge	EF.LP.dictionaryEdge	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpLinear	EF.LP.linearDictionaryEdge	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.SharpLinear	EF.LP.dictionaryOptimization	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkMetric	EF.LP.Walk.steps	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkMetric	EF.LP.Walk.self	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkMetric	EF.LP.Walk.between_iff	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkMetric	EF.LP.Walk.steps.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkMetric	_private.EF.WalkMetric.0.EF.LP.Walk.positive._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkMetric	EF.LP.Walk.length_symm	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkMetric	EF.LP.Walk.len	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkMetric	EF.LP.Walk.linear	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkMetric	EF.LP.Walk.tri	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkMetric	EF.LP.Walk.len.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkMetric	EF.LP.Walk.formula	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkMetric	EF.LP.Walk.positive	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkMetric	_private.EF.WalkMetric.0.EF.LP.Walk.positive._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkMetric	EF.LP.Walk.Between	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkMetric	EF.LP.Walk.Between.left	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkMetric	EF.LP.Walk.progress	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkMetric	EF.LP.Walk.Between.right	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkExpose	EF.LP.Walk.isolate	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkExpose	EF.LP.Walk.short	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkExpose	EF.LP.Walk.hits	def	false	false	propext,Quot.sound
+CONST	EF.WalkExpose	EF.LP.Walk.slope_eq	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkExpose	EF.LP.Walk.tilt	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkExpose	EF.LP.Walk.len.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkExpose	EF.LP.Walk.bound	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkExpose	EF.LP.Walk.slope	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkExpose	EF.LP.Walk.bound._proof_1	theorem	false	false	propext
+CONST	EF.WalkStep	EF.LP.Walk.First.move	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkStep	EF.LP.Walk.First.mk	constructor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkStep	EF.LP.Walk.First.member	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkStep	EF.LP.Walk.local_iff_global	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkStep	EF.LP.Walk.First	inductive	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkStep	EF.LP.Walk.First.casesOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkStep	EF.LP.Walk.First.exact	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkStep	EF.LP.Walk.First.rec	recursor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkStep	EF.LP.Walk.First.between	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkStep	EF.LP.Walk.First.future	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkStep	EF.LP.Walk.First.mk._flat_ctor	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkStep	EF.LP.Walk.firstStep	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkStep	EF.LP.Walk.First.recOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkStep	EF.LP.Walk.Between.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkStep	EF.LP.Walk.First.minimum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkStep	EF.LP.Walk.descent	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.Trace.length	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.Trace.casesOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.Trace.start	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.Trace.nested	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.Trace.separate	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.Trace.legal	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.Trace	inductive	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.Trace.small	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.trace	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.Trace.recOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.Trace.along	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	_private.EF.WalkTrace.0.EF.LP.Walk.Trace.monotone._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.trace._unary	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.Trace.rec	recursor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.Trace.between	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.First.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.Trace.mk	constructor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	_private.EF.WalkTrace.0.EF.LP.Walk.trace._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.WalkTrace	_private.EF.WalkTrace.0.EF.LP.Walk.trace._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	EF.WalkTrace	_private.EF.WalkTrace.0.EF.LP.Walk.Trace.length._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.Trace.monotone	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.Trace.mk._flat_ctor	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.Trace.finish	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	EF.LP.Walk.Trace.first	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkTrace	_private.EF.WalkTrace.0.EF.LP.Walk.Trace.along._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.WalkConvex	EF.LP.Walk.Trace.lower	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkConvex	EF.LP.Walk.Trace.optimal	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkConvex	_private.EF.WalkConvex.0.EF.LP.Walk.Trace.sublevel._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.WalkConvex	EF.LP.Walk.Trace.upper	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkConvex	EF.LP.Walk.Trace.chord	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkConvex	_private.EF.WalkConvex.0.EF.LP.Walk.Trace.lower._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.WalkConvex	EF.LP.Walk.slope.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkConvex	_private.EF.WalkConvex.0.EF.LP.Walk.Trace.upper._proof_1_4	theorem	true	false	propext,Quot.sound
+CONST	EF.WalkConvex	_private.EF.WalkConvex.0.EF.LP.Walk.Trace.sublevel._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.WalkConvex	_private.EF.WalkConvex.0.EF.LP.Walk.Trace.upper._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.WalkConvex	_private.EF.WalkConvex.0.EF.LP.Walk.Trace.upper._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	EF.WalkConvex	EF.LP.Walk.Trace.sublevel	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.WalkConvex	EF.LP.Walk.Trace.decreasing	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Walk	EF.LP.Walk.steps.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Walk	_private.EF.Walk.0.EF.LP.Walk.two._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.Walk	EF.LP.conformal_path	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.Walk	EF.LP.Walk.two	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLift	EF.Grid.move	def	false	false	
+CONST	EF.GridLift	EF.Grid.same_change	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLift	EF.Grid.family	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLift	EF.Grid.move.eq_1	theorem	false	false	
+CONST	EF.GridLift	_private.EF.GridLift.0.EF.Grid.change._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLift	_private.EF.GridLift.0.EF.Grid.change._proof_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLift	EF.Grid.witness	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLift	EF.Grid.point	def	false	false	propext,Quot.sound
+CONST	EF.GridLift	_private.EF.GridLift.0.EF.Grid.change._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLift	EF.Grid.point.congr_simp	theorem	false	false	propext,Quot.sound
+CONST	EF.GridLift	EF.Grid.mem_family	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLift	EF.Grid.family.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLift	EF.Grid.MConvex	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLift	EF.Grid.MConvex.lift	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLift	EF.Grid.change	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLift	EF.Grid.surplus	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLift	_private.EF.GridLift.0.EF.Grid.change._proof_1_4	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridSlots	_private.EF.GridSlots.0.EF.Grid.encode._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.GridSlots	EF.Grid.floor	def	false	false	
+CONST	EF.GridSlots	_private.EF.GridSlots.0.EF.Grid.endpoints._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.GridSlots	_private.EF.GridSlots.0.EF.Grid.MConvex.finite_lift._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.GridSlots	EF.Grid.encode	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridSlots	EF.Grid.point.eq_1	theorem	false	false	propext,Quot.sound
+CONST	EF.GridSlots	EF.Grid.endpoints	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridSlots	_private.EF.GridSlots.0.EF.Grid.fits._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridSlots	EF.Grid.width	def	false	false	
+CONST	EF.GridSlots	EF.Grid.tag.eq_1	theorem	false	false	
+CONST	EF.GridSlots	EF.Grid.MConvex.finite_lift	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridSlots	_private.EF.GridSlots.0.EF.Grid.endpoints._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.GridSlots	EF.Grid.fits	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridSlots	EF.Grid.tag	def	false	false	
+CONST	EF.GridSlots	_private.EF.GridSlots.0.EF.Grid.encode._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	EF.GridSlots	EF.Grid.Slots	def	false	false	
+CONST	EF.GridSlots	EF.Grid.full	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridRank	EF.Grid.rank_le	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridRank	EF.Grid.rank	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridRank	EF.Grid.weight.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridRank	_private.EF.GridRank.0.EF.Grid.target._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridRank	EF.Grid.target	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridRank	EF.Grid.weight	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridRank	EF.Grid.moment	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridRank	EF.Grid.rank_lift	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridRank	EF.Grid.rows	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridBound	EF.Grid.radius_mono	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridBound	_private.EF.GridBound.0.EF.Grid.radius_mono._proof_1_4	theorem	true	false	propext,Quot.sound
+CONST	EF.GridBound	EF.Grid.bound._proof_1	theorem	false	false	propext
+CONST	EF.GridBound	EF.Grid.bound_lift	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridBound	_private.EF.GridBound.0.EF.Grid.residual._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.GridBound	_private.EF.GridBound.0.EF.Grid.residual._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	EF.GridBound	_private.EF.GridBound.0.EF.Grid.residual._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.GridBound	EF.Grid.radius_lift	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridBound	EF.Grid.residual	theorem	false	false	propext,Quot.sound
+CONST	EF.GridBound	_private.EF.GridBound.0.EF.Grid.radius_mono._proof_1_5	theorem	true	false	propext,Quot.sound
+CONST	EF.GridBound	EF.Grid.radius	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridBound	EF.Grid.bound	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridBound	_private.EF.GridBound.0.EF.Grid.radius_mono._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.GridBound	_private.EF.GridBound.0.EF.Grid.radius_mono._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.GridBound	_private.EF.GridBound.0.EF.Grid.radius_mono._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	EF.GridMetric	EF.Grid.keeps.le	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridMetric	EF.Grid.total	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridMetric	EF.Grid.keeps	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridMetric	EF.Grid.rate	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridMetric	EF.Grid.keeps.zero	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridMetric	EF.Grid.contraction	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridMetric	_private.EF.GridMetric.0.EF.Grid.no_slot._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.GridMetric	EF.Grid.diff	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridMetric	EF.Grid.isometric	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridMetric	EF.Grid.dist	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridMetric	EF.Grid.no_slot	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridMetric	EF.Grid.oriented	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	EF.Grid.Path.legal	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	_private.EF.GridPath.0.EF.Grid.project_path._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	EF.GridPath	EF.Grid.Path.sublevel	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	_private.EF.GridPath.0.EF.Grid.project_path._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.GridPath	EF.Grid.Path.mk	constructor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	EF.Grid.Path	inductive	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	EF.Grid.Path.rising	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	EF.Grid.Path.mk._flat_ctor	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	EF.Grid.Path.decreasing	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	EF.Grid.Path.finish	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	EF.Grid.Path.first	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	EF.Grid.Path.length	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	EF.Grid.Path.casesOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	_private.EF.GridPath.0.EF.Grid.project_path._proof_1_10	theorem	true	false	propext,Quot.sound
+CONST	EF.GridPath	EF.Grid.Path.start	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	_private.EF.GridPath.0.EF.Grid.project_path._proof_1_9	theorem	true	false	propext,Quot.sound
+CONST	EF.GridPath	_private.EF.GridPath.0.EF.Grid.project_path._proof_1_11	theorem	true	false	propext,Quot.sound
+CONST	EF.GridPath	EF.Grid.MConvex.path	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	EF.Grid.Path.rec	recursor	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	_private.EF.GridPath.0.EF.Grid.project_path._proof_1_6	theorem	true	false	propext,Quot.sound
+CONST	EF.GridPath	EF.Grid.rate.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	_private.EF.GridPath.0.EF.Grid.project_path._proof_1_8	theorem	true	false	propext,Quot.sound
+CONST	EF.GridPath	EF.Grid.Path.small	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	EF.Grid.Path.chord	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	_private.EF.GridPath.0.EF.Grid.project_path._proof_1_5	theorem	true	false	propext,Quot.sound
+CONST	EF.GridPath	EF.Grid.Path.monotone	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	EF.Grid.Path.recOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	EF.Grid.project_path	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPath	_private.EF.GridPath.0.EF.Grid.project_path._proof_1_4	theorem	true	false	propext,Quot.sound
+CONST	EF.GridPath	_private.EF.GridPath.0.EF.Grid.project_path._proof_1_7	theorem	true	false	propext,Quot.sound
+CONST	EF.GridLocal	_private.EF.GridLocal.0.EF.Grid.MConvex.descent._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.GridLocal	EF.Grid.Best	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLocal	EF.Grid.dist_pos	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLocal	_private.EF.GridLocal.0.EF.Grid.MConvex.descent._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.GridLocal	EF.Grid.MConvex.local_iff_global	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLocal	EF.Grid.MConvex.descent	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridSelection	EF.Grid.finite_ball	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridSelection	EF.Grid.entry	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridSelection	EF.Grid.attain	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridSelection	EF.Grid.err	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridSensitivity	EF.Grid.MConvex.sensitivity	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLP	EF.Grid.mean_mid	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLP	_private.EF.GridLP.0.EF.Grid.counter._simp_1_1	theorem	true	false	propext
+CONST	EF.GridLP	_private.EF.GridLP.0.EF.Grid.mean_eq._simp_1_3	theorem	true	false	propext,Quot.sound
+CONST	EF.GridLP	EF.Grid.mean.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLP	EF.Grid.shifted.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLP	EF.Grid.shifted	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLP	EF.Grid.mean	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLP	EF.Grid.mean_eq	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLP	EF.Grid.mean_contraction	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLP	_private.EF.GridLP.0.EF.Grid.mean_eq._simp_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.GridLP	EF.LP.Feas.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLP	_private.EF.GridLP.0.EF.Grid.feasible_iff._simp_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.GridLP	EF.Grid.Law	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLP	EF.Grid.Vertex._proof_1	theorem	false	false	propext
+CONST	EF.GridLP	EF.Grid.Vertex	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLP	EF.Grid.counter	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLP	EF.Grid.feasible_iff	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridLP	_private.EF.GridLP.0.EF.Grid.mean_mid._simp_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.GridSample	EF.Grid.Law.of_slots	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridSample	_private.EF.GridSample.0.EF.Grid.sample_box._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.GridSample	EF.Grid.Law.lift	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridSample	EF.Grid.sample_box	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridVertex	EF.Grid.select_vertex	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridVertex	EF.Grid.Vertex.lift	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridProximity	EF.Grid.MConvex.proximity	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridProximity	EF.Grid.MConvex.near_slot	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridTransfer	EF.Grid.transfer	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridTransfer	EF.Grid.same_label	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPin	_private.EF.GridPin.0.EF.Grid.unit_box._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	EF.GridPin	EF.Grid.pin	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPin	EF.Grid.varying_box	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPin	EF.Grid.pinned.congr_simp	theorem	false	false	Quot.sound
+CONST	EF.GridPin	EF.Grid.pinned.eq_1	theorem	false	false	
+CONST	EF.GridPin	EF.Grid.Box	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPin	_private.EF.GridPin.0.EF.Grid.unit_box._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.GridPin	EF.Grid.unit_box	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridPin	EF.Grid.pinned	def	false	false	
+CONST	EF.GridBox	EF.Grid.unit_mean	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridBox	EF.Grid.fixed_box	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridAffine	EF.Grid.Box.interval	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridAffine	EF.Grid.Box.coarse	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridAffine	EF.Grid.boxed_vertex	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridAffine	EF.Grid.spread	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridAffine	EF.Grid.plane	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridAffine	EF.Grid.spread._proof_1	theorem	false	false	propext
+CONST	EF.GridAffine	EF.Grid.plane_self	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridAffine	EF.Grid.Box.major	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridAny	EF.Grid.triangle	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridAny	EF.Grid.OptimalMean.pinned_lift	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridAny	EF.Grid.OptimalMean	def	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridAny	EF.Grid.MConvex.any_mean	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridAny	EF.Grid.MConvex.approx	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridHull	_private.EF.GridHull.0.EF.Grid.blend._simp_1_1	theorem	true	false	propext,Quot.sound
+CONST	EF.GridHull	EF.Grid.sub_avg	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridHull	EF.Grid.blend	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridHull	EF.Grid.support_unique	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridDecompose	EF.Grid.decompose	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridDecompose	EF.Grid.linear_side	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridDecompose	EF.Grid.mean.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridAverage	EF.Grid.avg_bound	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridAverage	EF.Grid.avg_plane	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridAverage	EF.Grid.err.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridAverage	EF.Grid.mean_bound	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridAverage	EF.Grid.plane.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	EF.GridDistribution	EF.Grid.MConvex.near_law	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	X09Targets	X09.radius_eq	theorem	false	false	propext
+CONST	X09Targets	X09.targets	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	X09Targets	X09.D._proof_1	theorem	false	false	propext
+CONST	X09Targets	X09.D	def	false	false	propext,Classical.choice,Quot.sound
+CONST	X09Targets	X09.ceil_gap	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	X09Targets	X09.P	def	false	false	propext
+CONST	X09Targets	X09.L	def	false	false	propext
+CONST	X09Targets	X09.T	def	false	false	propext
+CONST	X09Polytope	X09.exact_optimization	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	X09Polytope	X09.slice_iff	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	X09Polytope	X09.optimal_vertex_mem_face	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	X09Polytope	X09.optimal_face	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	X09Polytope	X09.face	def	false	false	propext,Classical.choice,Quot.sound
+CONST	X09Polytope	X09.optimal_vertex	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	X09Polytope	X09.feasible	def	false	false	propext,Classical.choice,Quot.sound
+CONST	X09Valuation	X09.valuated_sensitivity	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	X09Valuation	X09.valuated_vertex	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	X09Valuation	X09.optimalMarginals	def	false	false	propext,Classical.choice,Quot.sound
+CONST	X09Valuation	X09.marginal_vertex	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Geometry	_private.FC7Geometry.0.FC7.expose._simp_1_1	theorem	true	false	propext
+CONST	FC7Geometry	FC7.endpoint	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Geometry	FC7.support_in_face	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Geometry	FC7.expose	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Perturb	EF.Valued.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Perturb	FC7.perturb	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Perturb	FC7.binary_left	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Perturb	FC7.binary_segment	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Perturb	FC7.indicator_price	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Edge	FC7.Best	def	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Edge	_private.FC7Edge.0.FC7.edge_length._simp_1_1	theorem	true	false	propext
+CONST	FC7Edge	FC7.ends_mem	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Edge	FC7.edge_length	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Edge	FC7.select_pair	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Edge	FC7.optimalHull	def	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Hamming	FC7.argmax_extreme	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Hamming	FC7.Best.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Hamming	FC7.integer_hull_hamming	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Hamming	EF.bases.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Hamming	_private.FC7Hamming.0.FC7.integer_hull_hamming._simp_1_6	theorem	true	false	propext
+CONST	FC7Hamming	_private.FC7Hamming.0.FC7.integer_hull_hamming._simp_1_7	theorem	true	false	propext
+CONST	FC7Hamming	_private.FC7Hamming.0.FC7.integer_hull_hamming._simp_1_4	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	FC7Hamming	FC7.exposed_edge_hamming	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Hamming	_private.FC7Hamming.0.FC7.indicator_hamming._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	FC7Hamming	FC7.indicator_hamming	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Hamming	_private.FC7Hamming.0.FC7.integer_hull_hamming._simp_1_5	theorem	true	false	propext,Quot.sound
+CONST	FC7Hamming	FC7.edge_hamming	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC7Hamming	FC7.optimalHull.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Bound	X09.grid_diam	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Bound	X09.grid_radius	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Bound	_private.FC8Bound.0.X09.grid_slack._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	FC8Bound	_private.FC8Bound.0.X09.grid_slack._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	FC8Bound	X09.grid_bound	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Bound	_private.FC8Bound.0.X09.grid_diam._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	FC8Bound	_private.FC8Bound.0.X09.grid_radius._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	FC8Bound	_private.FC8Bound.0.X09.grid_slack._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	FC8Bound	X09.grid_radius_slack	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Bound	X09.grid_slack	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Bound	X09.grid_labels	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Mean	X09.grid_envelope_min	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Mean	X09.gridCosts	def	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Mean	X09.grid_hull_iff	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Mean	X09.grid_moment	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Mean	X09.gridSlice	def	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Mean	X09.gridEnvelope.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Mean	X09.gridPoints	def	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Mean	X09.gridFace	def	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Mean	X09.grid_law_iff	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Mean	X09.gridEnvelope	def	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Mean	_private.FC8Mean.0.X09.grid_moment._simp_1_1	theorem	true	false	
+CONST	FC8Corollary	X09.grid_face_iff	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Corollary	X09.grid_vertex	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Corollary	X09.grid_sensitivity	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC8Corollary	X09.grid_proximity	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Basic	X09.gridOpt	def	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Basic	X09.gridOpt_mem_hull	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Basic	X09.gridHull	def	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Basic	X09.gridReal	def	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Face	_private.FC9Face.0.X09.grid_atom_in_face._simp_1_2	theorem	true	false	
+CONST	FC9Face	X09.grid_face_price	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Face	X09.gridPrice	def	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Face	_private.FC9Face.0.X09.grid_atom_in_face._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	FC9Face	X09.gridPrice.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Face	X09.grid_atom_in_face	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Step	EF.Grid.move.congr_simp	theorem	false	false	Quot.sound
+CONST	FC9Step	_private.FC9Step.0.X09.grid_tilt._simp_1_1	theorem	true	false	propext,Quot.sound
+CONST	FC9Step	_private.FC9Step.0.X09.grid_face_step._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	FC9Step	_private.FC9Step.0.X09.grid_face_step._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	FC9Step	X09.grid_face_step	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Step	EF.Grid.dist.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Step	X09.grid_restrict_face	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Step	X09.grid_tilt	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Saturation	_private.FC9Saturation.0.X09.grid_mean_weight._simp_1_1	theorem	true	false	
+CONST	FC9Saturation	X09.grid_jensen	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Saturation	X09.grid_mean_weight	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Saturation	_private.FC9Saturation.0.X09.grid_jensen._simp_1_1	theorem	true	false	propext,Quot.sound
+CONST	FC9Saturation	_private.FC9Saturation.0.X09.grid_mean_weight._simp_1_2	theorem	true	false	propext,Quot.sound
+CONST	FC9Saturation	X09.grid_saturated	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Saturation	X09.gridReal.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Gap	X09.grid_consecutive	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Gap	X09.gridReal_injective	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Gap	X09.grid_segment_box	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Gap	X09.grid_line	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Primitive	X09.grid_factor	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Primitive	X09.grid_integral_scale	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Primitive	X09.grid_primitive_exists	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Primitive	X09.grid_edge_endpoints	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Primitive	X09.grid_left_extreme	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Edge	X09.grid_primitive_direction	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Edge	_private.FC9Edge.0.X09.grid_gap_iff_primitive._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	FC9Edge	X09.grid_primitive_le	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Edge	_private.FC9Edge.0.X09.grid_gap_iff_primitive._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	FC9Edge	X09.grid_primitive	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	FC9Edge	X09.grid_gap_iff_primitive	theorem	false	false	propext,Classical.choice,Quot.sound
+PASS	141	1011

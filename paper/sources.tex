@@ -1,0 +1,161 @@
+\section{Context and scope}
+The transport lemma has an unweighted antecedent. For two points in
+a polymatroid base polytope Harks and Timmermans
+\cite[Lemma 3.2]{ht} give a flow with capacities obtained from
+feasible one-way exchanges. Projecting a matroid basis polytope onto
+type counts explains the connection with the zero-cost setting.
+Here each capacity witness must also have cost no greater
+than the starting basis. This requirement enters before the
+zero-sum selection. Copy and aggregation operations belong to
+the usual discrete convex framework \cite{murota}.
+
+A related multiple exchange appears in
+\cite[Corollary 3.3]{harks}. In the notation of
+Lemma~\ref{lem:transport}, first restrict the matroid to
+$A\cup B$ and apply that result to $(A\setminus A_I)\cup B_J$. When $|A_I|+|B_J|-|A|$ is positive
+it yields a bidirectional exchange between $A_I$ and $B_J$ of
+at least this size. With linear costs and $A$ optimal this
+does not increase the cost at $B$. Such a witness can mix many
+types. Our argument requires separate cost bounds for the
+individual cells and works for valuations.
+
+Barritz \cite[Lemmas 2.1 and 3.1]{bar} gives an exact count criterion
+and mixed primal and dual capacity inequalities.
+His interval descent result \cite[Theorem 1.3]{bar} concerns
+represented matroids with at most three labels on each side.
+The distinction between actual exchanges and count witnesses
+is relevant here. Our argument needs a cost-nonincreasing witness for each
+transport cell and bounds the total probability in the mixture.
+
+For two distinct labels, fixing the sum amounts to fixing the
+count of one class. See Takazawa~\cite{tak} for the colour-induced
+budget problem and \cite[Proposition 4.1]{os} and
+\cite[Propositions 3.5 and 4.1]{fin} for transitions between
+adjacent optimal count layers. With many labels, an exact sum
+need not determine the counts.
+
+Aliev et al.\ \cite[Theorem 1]{aajo} give proximity from a specified
+optimal vertex for standard-form integer programs in terms of
+the full constraint matrix. Even a system with $r$ binary choices
+and one exact sum illustrates the difference in parameters.
+With one equation per pair and a row selecting the second member
+of each pair, the matrix has a unit maximal minor and its Gram
+determinant is $r2^{r-1}$, by taking the Schur complement of $2I_r$.
+
+Aprile et al.\ \cite[Proposition 13 and its proof, pp.~14--15]{aprile} obtain strong
+proximity for a totally unimodular system with additional rows
+whose action on primitive circuits is bounded. For partition
+matroids with fixed part sizes, the equations of the parts give
+such a system and each circuit interchanges two coordinates
+in a part. The circuit bound is then $2\Delta$. An integer-objective
+formulation gives the same comparison here. For
+an attainable target the slice is rational, and a rational cost
+can preserve all ties and strict comparisons on its finite vertex
+set and on the feasible bases. Indeed the tie equations cut out
+a rational subspace, and strict comparisons persist in a relative
+neighbourhood. Clear denominators. For a general matroid our
+argument requires no totally unimodular representation.
+
+Liu, Oki and Xu \cite[Theorem 1]{lox} bound the number of exchanges for an
+optimum avoiding a finite forbidden set in terms of its size.
+Excluding all other attainable integer weights can require an
+unbounded forbidden set. In $U_{r,2r}$ with $r$ weights zero
+and $r$ weights one, excluding the other attainable totals directly
+requires $r$ forbidden values. Chen
+\cite[Theorem 1.1 and Corollaries 4.2--4.3]{chen} obtains weighted
+bounds for several forbidden sets, with different hypotheses
+on representability and the groups. For the same example, taking a
+single sum modulo $h$ and seeking the middle layer for even $r$
+requires $h>r/2$ to distinguish it from every other layer.
+These are obstructions to direct encodings only.
+Bhardwaj \cite[Theorem 8.1]{bhardwaj} also studies polynomial penalties
+for realizable valuations. A direct nonvanishing test for one exact
+layer can have unbounded degree even on $2k$ disjoint binary parts,
+one choice per part, with labels zero and one and target $k$.
+If a polynomial is nonzero at a target witness and zero off the
+layer, fix the $k$ ones of that witness. On the other $k$ Boolean
+variables the multilinear representative must be a nonzero
+multiple of $\prod_i(1-x_i)$, by uniqueness of multilinear
+interpolation. Reduction on the Boolean cube cannot increase
+degree. This observation concerns only this encoding.
+
+Maggiar and Candogan \cite[Theorem 2]{mc}
+control the constraint residual in rounding a continuous optimum.
+Here the output is required to have an exact attainable weight and
+to be optimal at that weight. Long even cycles already obstruct
+feasibility proximity for a general intersection of two matroids
+\cite{erw}.
+
+\paragraph{Formal verification and AI disclosure.}
+The accompanying Lean~4 sources prove the statements of
+Theorems~\ref{thm:linear} and~\ref{thm:val} and
+Corollaries~\ref{cor:edge}--\ref{cor:primitive}. An edge is represented
+by a nondegenerate segment that is a face. For
+Corollary~\ref{cor:primitive} the formal proof constructs short
+coordinatewise monotone steps within the optimal face. The paper
+instead projects a path from a binary polytope. The inequality
+reduction and the complexity analysis lie outside the formal results.
+
+OpenAI's ChatGPT and Codex agents developed the arguments, wrote
+the manuscript and Lean proofs, and ran the formal checks. A human
+organizer set the goals and coordinated the work. Gemini supplied
+literature leads. This unsigned draft has not undergone independent
+human peer review. References to earlier results are welcome.
+
+\begin{thebibliography}{99}
+\bibitem{aprile} M. Aprile, S. Fiorini, G. Joret, S. Kober,
+M. T. Seweryn, S. Weltge and Y. Yuditsky,
+\emph{Integer programs with nearly totally unimodular matrices: the cographic case},
+\href{https://arxiv.org/abs/2407.09477v2}{arXiv:2407.09477v2}.
+\bibitem{bhardwaj} A. Bhardwaj, \emph{Sharp proximity for group-labeled matroid bases},
+\href{https://optimization-online.org/wp-content/uploads/2026/10/proximitybound.pdf}{Optimization Online preprint}.
+\bibitem{chen} L. Chen, \emph{Sharp proximity bounds for group-labelled matroid bases},
+\href{https://doi.org/10.5281/zenodo.25517035}{Zenodo, version 3, 2026}.
+\bibitem{dks} I. Doron-Arad, A. Kulik and H. Shachnai,
+\emph{Lower bounds for matroid optimization problems with a linear constraint},
+\href{https://arxiv.org/abs/2307.07773v2}{arXiv:2307.07773v2}.
+\bibitem{bar} R. Barritz, \emph{Count realisation and interval-count
+descent for labelled matroid bases},
+\href{https://doi.org/10.5281/zenodo.25460037}{Zenodo, version 2, 2026}.
+\bibitem{ew} F. Eisenbrand and R. Weismantel, \emph{Proximity results
+and faster algorithms for Integer Programming using the Steinitz Lemma},
+\href{https://arxiv.org/abs/1707.00481}{arXiv:1707.00481}.
+\bibitem{erw} F. Eisenbrand, L. Rohwedder and K. W\k{e}grzycki,
+\emph{Sensitivity, Proximity and FPT Algorithms for Exact Matroid Problems},
+\href{https://arxiv.org/abs/2404.03747v2}{arXiv:2404.03747v2}. FOCS 2024, \href{https://doi.org/10.1109/FOCS61266.2024.00100}{conference version}.
+\bibitem{ht} T. Harks and V. Timmermans,
+\emph{Uniqueness of Equilibria in Atomic Splittable Polymatroid Congestion Games},
+\href{https://arxiv.org/abs/1512.01375v3}{arXiv:1512.01375v3}.
+\bibitem{lox} S. Liu, T. Oki and C. Xu,
+\emph{Proximity Theorem and FPT Algorithm for Minimum Group-labeled Matroid Bases},
+\href{https://arxiv.org/abs/2610.32798}{arXiv:2610.32798}.
+\bibitem{mc} A. Maggiar and O. Candogan,
+\emph{Distributed Optimization of $M$-Convex Functions Subject to Linear Constraints via Continuous Relaxation and Shapley-Folkman Decomposition},
+\href{https://arxiv.org/abs/2611.27732}{arXiv:2611.27732}.
+\bibitem{murota} K. Murota,
+\emph{On Basic Operations Related to Network Induction of Discrete Convex Functions},
+\href{https://arxiv.org/abs/2001.03018}{arXiv:2001.03018}.
+\bibitem{gls} M. Gr\"otschel, L. Lov\'asz and A. Schrijver,
+\href{https://link.springer.com/book/10.1007/978-3-642-78240-4}{Geometric Algorithms and Combinatorial Optimization},
+Springer, second edition, 1993.
+\bibitem{schrijver} A. Schrijver, \emph{Combinatorial Optimization:
+Polyhedra and Efficiency}, Springer, 2003, Chapters 40 and 41.
+\bibitem{harks} T. Harks, \emph{Uniqueness, proximity, and scaling in
+atomic splittable polymatroid congestion games},
+\href{https://arxiv.org/abs/2611.25757v1}{arXiv:2611.25757v1}.
+\bibitem{aajo} I. Aliev, G. Averkov, W. Jones and T. Oertel,
+\emph{Optimal proximity bound and product function estimates in integer linear programming},
+\href{https://arxiv.org/abs/2606.13579v2}{arXiv:2606.13579v2}.
+
+\bibitem{tak} K. Takazawa, \emph{An efficient algorithm for minimizing
+M-convex functions under a color-induced budget constraint},
+\href{https://doi.org/10.1016/j.orl.2023.01.003}{Oper. Res. Lett. 51 (2023), 128--132}.
+\bibitem{os} T. Oki and A. Shioura,
+\emph{Steepest descent algorithm for M-convex function minimization using long step length},
+\href{https://arxiv.org/abs/2503.01110v1}{arXiv:2503.01110v1}.
+\bibitem{fin} E. H. Fukuda, S. Iwata and I. Nakagawa,
+\emph{Biobjective optimization with M-convex functions},
+\href{https://arxiv.org/abs/2507.23423v2}{arXiv:2507.23423v2}.
+\end{thebibliography}
+
+

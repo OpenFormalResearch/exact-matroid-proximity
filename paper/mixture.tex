@@ -1,0 +1,109 @@
+\section{Short mixtures}
+A distribution on $\cB$ means a probability distribution on bases.
+Its marginal is the mean of their indicator vectors.
+
+\begin{lemma}\label{lem:fibre}
+Fix a valuation $a$ and partition $E$ into classes. If the expected number of
+elements in each class is an integer under a distribution on $\cB$,
+there is a basis with exactly these class counts and cost at most
+the expected cost under $a$.
+\end{lemma}
+\begin{proof}
+Minimize expected cost subject to the expected counts. By finite
+linear programming duality there are class prices for which all
+bases used by an optimal distribution minimize the valuation after
+the addition of the corresponding linear costs. These minimizing
+bases form a matroid. Its basis polytope meets the specified class
+equalities. We recall why this intersection is integral.
+
+Use the matroid basis polytope description
+$z\ge0$, $z(E)=r(E)$ and $z(S)\le r(S)$ for every
+$S\subseteq E$, with $r$ the rank function of the minimizing matroid
+\cite{schrijver}. At a hypothetical fractional vertex take a maximal chain of tight
+rank sets including the empty and whole sets. Tight sets are closed
+under intersection and union by submodularity. Every tight set is a
+union of chain difference blocks, since otherwise intersecting it
+with an upper chain member and adding the previous member would
+refine the chain. Form a bipartite multigraph with one edge for
+each fractional coordinate joining its block to its class. Both
+kinds of vertices have integer totals and hence no vertex has
+degree one. A cycle exists, possibly a parallel pair. Alternating a
+sufficiently small amount on that cycle in either direction preserves
+all tight constraints, a contradiction. Thus an integral point
+exists. The price contribution is constant at the given counts, so
+the corresponding basis attains the optimal expected cost.
+\end{proof}
+
+We give the classical Steinitz-type bound directly for completeness
+(see also \cite{ew}).
+\begin{lemma}\label{lem:zero}
+A zero-sum multiset of vectors in $\Z^m$ of $\ell_\infty$ norm at most
+$2\Delta$ splits into nonempty zero-sum blocks of size at most $L$.
+\end{lemma}
+\begin{proof}
+Take a minimal nonempty zero-sum submultiset and form the matrix
+$V$ of its $s$ columns. In $\{u\in[0,1]^s:Vu=0\}$ start at zero
+and follow edges strictly increasing $\sum_j u_j$, restricting to the
+face that keeps every coordinate already at one equal to one. This
+ends at the all-ones vector. Indeed that vector remains feasible,
+each nonoptimal vertex has an improving edge and there are finitely
+many vertices. Append newly attained ones at each step in any order,
+appending nothing if there are none.
+In the relative interior of an edge at most $m+1$ coordinates are
+fractional, by counting two-sided directions. After writing at least
+one new index from a step, the remaining new ones and all fractional
+coordinates at its endpoint thus number at most $m$. The endpoint
+equation bounds the $\ell_\infty$ norm of each prefix sum by $2m\Delta$.
+The prefixes from the empty prefix up to length $s-1$ have distinct
+sums by minimality, giving $s\le (4m\Delta+1)^m$.
+Remove this submultiset and repeat.
+\end{proof}
+
+\begin{proposition}\label{prop:near}
+Let $A$ minimize a valuation $a$ globally. Among all minimizers $B$
+at an attainable prescribed weight $b'$, choose one nearest to $A$. Then
+\[
+ |A\setminus B|\le L\big(T^2+D(W(A),b')\big).
+\]
+\end{proposition}
+\begin{proof}
+Keep $A\cap B$ fixed and restrict the remaining choices to
+$A\triangle B$, subtracting the common weight from both targets.
+The induced valuation on the remaining basis family satisfies
+\eqref{eq:valuation}, since the common elements are never exchanged.
+We retain the names $A,B$ for the resulting disjoint bases and
+write $k=|A|=|B|$, $d=D(W(A),W(B))$.
+The conclusion holds for $k=0$.
+
+Group each side separately by equality of columns of $W$, obtaining
+types $A_i,B_j$ with columns $u_i,v_j$. Apply
+Lemma~\ref{lem:transport}. Include $f_{ij}$ copies of $u_i-v_j$
+and assign charge $1/r_{ij}$ to each such copy. Pairs of zero capacity
+are unused. The total vector is $W(A)-W(B)$ and the total charge
+is at most $T^2$. Add $d$ integer vectors of $\ell_\infty$ norm at most
+$2\Delta$ to make the sum zero by splitting each coordinate of the
+negative sum into $d$ bounded integers. When $d=0$ add nothing.
+
+If $k>L(T^2+d)$, Lemma~\ref{lem:zero} gives more than $T^2+d$
+blocks. At most $d$ contain added vectors, so some original-only
+block has charge at most one. Let $\lambda_{ij}$ count the copies
+in that block. Then
+\[
+ \sum\lambda_{ij}>0,\qquad \sum\lambda_{ij}(u_i-v_j)=0,\qquad
+ \sum_{r_{ij}>0}\lambda_{ij}/r_{ij}\le1 .
+\]
+Choose basis $B-Y_{ij}+X_{ij}$ with probability
+$\lambda_{ij}/r_{ij}$ for each used pair and $B$ with the remaining
+probability. Its expected cost is at most $a(B)$. The expected
+counts in $A_i$ and $B_j$ are respectively $\sum_j\lambda_{ij}$
+and $|B_j|-\sum_i\lambda_{ij}$, all integral. By
+Lemma~\ref{lem:fibre} these counts are attained together by a basis
+of cost at most $a(B)$. Its weight is $W(B)$ by the zero-sum
+identity. It contains exactly $\sum_{ij}\lambda_{ij}$ elements
+of $A$, a number between $1$ and $L$. It thus differs from $B$ on
+at most $2L$ coordinates and is strictly closer to $A$. Restoring the
+common elements contradicts optimality or the choice of a nearest
+minimizer. The proof uses no simultaneous realization of the individual
+exchanges.
+\end{proof}
+

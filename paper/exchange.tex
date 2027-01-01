@@ -1,0 +1,77 @@
+\section{Transport by cost-nonincreasing exchanges}
+Let $\cB$ be a nonempty family of equicardinal subsets of $E$.
+Take a cost $a:\cB\to\R$ and use the minimization convention for a valuated matroid. For every
+$C,D\in\cB$ and $e\in C\setminus D$ there is $f\in D\setminus C$
+such that both exchanges belong to $\cB$ and the cost $a$ satisfies
+\begin{equation}\label{eq:valuation}
+ a(C-e+f)+a(D-f+e)\le a(C)+a(D).
+\end{equation}
+In particular $\cB$ is a matroid basis family. Adding any linear
+cost preserves the inequality. The minimizers themselves form a
+matroid basis family since both exchanged costs at a pair of
+minimizers must also be minimal.
+Ordinary linear costs satisfy \eqref{eq:valuation} by symmetric basis
+exchange. Indeed the fundamental circuit of $e$ over $D$ has some
+other element $f$ outside the closure of $C-e$, since otherwise
+it would span $e$ in that closure.
+
+\begin{lemma}\label{lem:transport}
+Suppose $A,B$ are disjoint bases of size $k$, and $A$ minimizes $a$.
+Partition $A$ into $A_i$ and $B$ into $B_j$, respectively.
+There exist $X_{ij}\subseteq A_i$, $Y_{ij}\subseteq B_j$ of equal
+size $r_{ij}$ such that $B-Y_{ij}+X_{ij}$ is a basis of cost at most
+$a(B)$, and nonnegative integers $f_{ij}$ such that
+\[
+ \sum_j f_{ij}=|A_i|,\qquad \sum_i f_{ij}=|B_j|,\qquad
+ f_{ij}\le r_{ij}.
+\]
+The sets from different pairs may overlap.
+\end{lemma}
+\begin{proof}
+Restrict to $A\cup B$. Break ties by a common linear perturbation,
+first maximizing the intersection with $A$ and then using distinct
+subset sums. By finiteness, the perturbation can preserve every
+strict ordering of costs. For $H\subseteq S$ write $C(S,H)$ for the
+unique perturbed optimum among bases contained in $S$ and containing
+$H$, whenever feasible. Two monotonicity properties follow.
+\begin{enumerate}
+\item Shrinking $S$ with $H$ fixed retains every previously chosen
+element still allowed. If $C$ is the old basis, $D$ the new one and
+$e\in C\setminus D$ a lost element still allowed, exchange $e$ as
+in \eqref{eq:valuation}. The changed $C$ remains feasible for the
+old problem and the changed $D$ for the new one. This contradicts
+uniqueness.
+\item Enlarging $H$ with $S$ fixed retains every previous rejection
+except possibly the newly forced elements. Otherwise exchange a new,
+unforced $e\in D\setminus C$ from $D$ to $C$ and apply the same
+argument.
+\end{enumerate}
+
+Set $C_{ij}=C(B\cup A_i,B\setminus B_j)$. This is feasible since
+$B$ is an option, so its original cost is at most $a(B)$. Put
+$X_{ij}=C_{ij}\setminus B$, $Y_{ij}=B\setminus C_{ij}$ and
+$r_{ij}=|X_{ij}|=|Y_{ij}|$.
+
+For arbitrary sets $I,J$ of row and column indices write
+$A_I=\bigcup_{i\in I}A_i$ and $B_J=\bigcup_{j\in J}B_j$.
+Start at the unique perturbed optimum $A$ on the whole union,
+with no elements forced, and shrink to $B\cup A_I$. All of $A_I$ survives.
+Force $B\setminus B_J$. At most $|B\setminus B_J|$ new elements
+can enter. If $s_i$ elements of $A_i$ remain, then
+$\sum_{i\in I}s_i\ge |A_I|-|B\setminus B_J|$.
+For each $i\in I$ shrink further to $B\cup A_i$. At least $s_i$
+elements of $A_i$ survive. Thus the basis rejects at least $s_i$
+elements of $B_J$. For each $j\in J$ separately, force
+$B\setminus B_j$. All of the previously rejected elements of $B_j$
+are rejected in $C_{ij}$. Summing first over $j$ proves
+\[
+ \sum_{i\in I,j\in J}r_{ij}\ge\sum_{i\in I}s_i
+ \ge |A_I|-|B\setminus B_J|.
+\]
+Connect a source to the rows with capacities $|A_i|$, the rows
+to the columns with capacities $r_{ij}$, and the columns to a
+sink with capacities $|B_j|$. A cut with rows $I$ on the source
+side and columns $J$ on the sink side has capacity
+$k-|A_I|+\sum_{i\in I,j\in J}r_{ij}+|B\setminus B_J|\ge k$.
+An integral maximum flow therefore saturates both outer layers.
+\end{proof}
